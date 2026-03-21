@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "llama-3.1-8b-instant"
 
 
 # ---- Generate Learning Path ----
@@ -77,7 +77,6 @@ nothing else, no explanation, no markdown:
     "skill": "Programming",
     "level": "beginner",
     "duration_weeks": 1,
-    "link": "https://...",
     "reason": "Why this step comes at this position"
   }}
 ]
@@ -109,7 +108,16 @@ nothing else, no explanation, no markdown:
 
     except json.JSONDecodeError as e:
         print(f"  ⚠ JSON parse error: {e}")
-        print(f"  Raw output: {raw_output[:200]}")
+        print(f"  Raw output: {raw_output}")
+        try:
+            import re
+            json_match = re.search(r'\[.*\]', raw_output, re.DOTALL)
+            if json_match:
+                learning_path = json.loads(json_match.group())
+                print(f"  ✅ Recovered JSON with regex")
+                return learning_path
+        except:
+            pass
         return None
 
 

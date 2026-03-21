@@ -1,7 +1,28 @@
 import pdfplumber
-from groq import Groq
 import json
 import os
+from groq import Groq
+from dotenv import load_dotenv
+
+load_dotenv()
+
+
+# ─────────────────────────────────────────────
+# HELPERS
+# ─────────────────────────────────────────────
+
+def _get_client():
+    return Groq(api_key=os.getenv("GROQ_API_KEY"))
+
+
+def ask_ai(prompt):
+    client = _get_client()
+    response = client.chat.completions.create(
+        model="llama-3.1-8b-instant",
+        messages=[{"role": "user", "content": prompt}],
+        temperature=0.1
+    )
+    return response.choices[0].message.content.strip()
 
 
 def _extract_text_from_pdf(pdf_file) -> str:
@@ -11,211 +32,591 @@ def _extract_text_from_pdf(pdf_file) -> str:
             page_text = page.extract_text()
             if page_text:
                 text += page_text + "\n"
-    return text.strip()
+    return text.encode("utf-8", errors="ignore").decode("utf-8").strip()
 
 
-def _get_client():
-    return Groq(api_key=os.getenv("GROQ_API_KEY"))
+def _clean_json(result):
+    result = result.replace("```json", "").replace("```", "").strip()
+    return result
 
 
-def _clean_json(raw_output):
-    raw_output = raw_output.strip()
-    if raw_output.startswith("```"):
-        raw_output = raw_output.split("```")[1]
-        if raw_output.startswith("json"):
-            raw_output = raw_output[4:]
-    return raw_output.strip()
+# ─────────────────────────────────────────────
+# SKILL MAPPING — Raw → O*NET Names
+# ─────────────────────────────────────────────
 
+SKILL_MAPPING = {
+    # Programming
+    "python": "Programming",
+    "java": "Programming",
+    "c++": "Programming",
+    "c": "Programming",
+    "c#": "Programming",
+    "javascript": "Programming",
+    "typescript": "Programming",
+    "html": "Programming",
+    "css": "Programming",
+    "sql": "Programming",
+    "mysql": "Programming",
+    "postgresql": "Programming",
+    "mongodb": "Programming",
+    "coding": "Programming",
+    "software development": "Programming",
+    "web development": "Programming",
+    "backend": "Programming",
+    "frontend": "Programming",
+    "fullstack": "Programming",
+    "node.js": "Programming",
+    "react": "Programming",
+    "django": "Programming",
+    "flask": "Programming",
+    "spring": "Programming",
+    "ruby": "Programming",
+    "php": "Programming",
+    "swift": "Programming",
+    "kotlin": "Programming",
+    "rust": "Programming",
+    "go": "Programming",
+    "scala": "Programming",
+    "r": "Programming",
+    "matlab": "Programming",
+
+    # Complex Problem Solving
+    "problem solving": "Complex Problem Solving",
+    "algorithms": "Complex Problem Solving",
+    "data structures": "Complex Problem Solving",
+    "competitive programming": "Complex Problem Solving",
+    "leetcode": "Complex Problem Solving",
+    "dynamic programming": "Complex Problem Solving",
+    "graph algorithms": "Complex Problem Solving",
+    "optimization": "Complex Problem Solving",
+    "object-oriented programming": "Complex Problem Solving",
+    "oop": "Complex Problem Solving",
+    "design patterns": "Complex Problem Solving",
+
+    # Operations Analysis
+    "data analysis": "Operations Analysis",
+    "pandas": "Operations Analysis",
+    "numpy": "Operations Analysis",
+    "matplotlib": "Operations Analysis",
+    "seaborn": "Operations Analysis",
+    "scikit-learn": "Operations Analysis",
+    "tableau": "Operations Analysis",
+    "power bi": "Operations Analysis",
+    "data visualization": "Operations Analysis",
+    "exploratory data analysis": "Operations Analysis",
+    "eda": "Operations Analysis",
+    "business analysis": "Operations Analysis",
+    "reporting": "Operations Analysis",
+
+    # Systems Evaluation
+    "model evaluation": "Systems Evaluation",
+    "testing": "Systems Evaluation",
+    "unit testing": "Systems Evaluation",
+    "integration testing": "Systems Evaluation",
+    "hyperparameter tuning": "Systems Evaluation",
+    "benchmarking": "Systems Evaluation",
+    "performance testing": "Systems Evaluation",
+    "quality assurance": "Systems Evaluation",
+    "qa": "Systems Evaluation",
+    "feature engineering": "Systems Evaluation",
+    "model selection": "Systems Evaluation",
+
+    # Mathematics
+    "statistics": "Mathematics",
+    "probability": "Mathematics",
+    "discrete mathematics": "Mathematics",
+    "linear algebra": "Mathematics",
+    "calculus": "Mathematics",
+    "probability & statistics": "Mathematics",
+    "math": "Mathematics",
+    "numerical methods": "Mathematics",
+
+    # Troubleshooting
+    "debugging": "Troubleshooting",
+    "error fixing": "Troubleshooting",
+    "issue resolution": "Troubleshooting",
+    "bug fixing": "Troubleshooting",
+    "root cause analysis": "Troubleshooting",
+
+    # Critical Thinking
+    "analytical thinking": "Critical Thinking",
+    "logic": "Critical Thinking",
+    "reasoning": "Critical Thinking",
+    "analysis": "Critical Thinking",
+    "critical analysis": "Critical Thinking",
+
+    # Systems Analysis
+    "system design": "Systems Analysis",
+    "architecture": "Systems Analysis",
+    "software architecture": "Systems Analysis",
+    "requirements analysis": "Systems Analysis",
+    "uml": "Systems Analysis",
+    "api design": "Systems Analysis",
+    "microservices": "Systems Analysis",
+
+    # Machine Learning / AI
+    "machine learning": "Operations Analysis",
+    "deep learning": "Operations Analysis",
+    "nlp": "Operations Analysis",
+    "natural language processing": "Operations Analysis",
+    "computer vision": "Operations Analysis",
+    "reinforcement learning": "Operations Analysis",
+    "supervised learning": "Operations Analysis",
+    "unsupervised learning": "Operations Analysis",
+    "neural networks": "Operations Analysis",
+    "tensorflow": "Operations Analysis",
+    "pytorch": "Operations Analysis",
+    "keras": "Operations Analysis",
+    "opencv": "Operations Analysis",
+    "ultralytics": "Operations Analysis",
+    "yolo": "Operations Analysis",
+    "transformers": "Operations Analysis",
+    "llm": "Operations Analysis",
+
+    # DevOps / Cloud
+    "git": "Systems Analysis",
+    "docker": "Systems Analysis",
+    "kubernetes": "Systems Analysis",
+    "aws": "Systems Analysis",
+    "azure": "Systems Analysis",
+    "gcp": "Systems Analysis",
+    "ci/cd": "Systems Analysis",
+    "linux": "Systems Analysis",
+    "devops": "Systems Analysis",
+
+    # Streamlit / Dashboards
+    "streamlit": "Systems Evaluation",
+    "gradio": "Systems Evaluation",
+    "dashboard": "Systems Evaluation",
+}
+
+# Non-technical skills to ALWAYS filter out for technical roles
+NON_TECHNICAL_SKILLS = [
+    "active listening",
+    "reading comprehension",
+    "writing",
+    "coordination",
+    "monitoring",
+    "judgment and decision making",
+    "negotiation",
+    "management of personnel resources",
+    "social perceptiveness",
+    "instructing",
+    "service orientation",
+    "speaking",
+    "time management",
+    "persuasion",
+]
+
+# Technical role keywords
+TECHNICAL_KEYWORDS = [
+    "developer", "engineer", "programmer", "data scientist",
+    "machine learning", "software", "devops", "backend",
+    "frontend", "fullstack", "analyst", "architect", "ml",
+    "data engineer", "cloud", "security", "network", "system",
+    "database", "web", "mobile", "ai", "research", "intern"
+]
+
+
+def _is_technical_role(job_title: str) -> bool:
+    job_title_lower = job_title.lower()
+    return any(kw in job_title_lower for kw in TECHNICAL_KEYWORDS)
+
+
+# ─────────────────────────────────────────────
+# FUNCTION 1: parse_resume
+# ─────────────────────────────────────────────
 
 def parse_resume(pdf_file) -> dict:
-    raw_text = _extract_text_from_pdf(pdf_file)
-    client = _get_client()
+    resume_text = _extract_text_from_pdf(pdf_file)
 
     prompt = f"""
-You are an expert resume parser and skills assessor.
+You are an expert HR analyst with 25 years experience.
+Analyze this resume and return ONLY a JSON object.
 
-Analyze this resume and extract the candidate's skills.
-Map each skill to the closest O*NET standard skill name from this list:
+SCORING RULES:
+- Each year at real company = 10 points
+- Each year at internship = 5 points
+- College/university = 0 points
+- Real project with users = 15 points
+- Personal project = 5 points
+- College project = 2 points
+- Led team at real company = 15 points
+- Led team at internship = 7 points
+- Led college team = 1 point
 
-O*NET Standard Skill Names (use EXACTLY these names):
-- "Programming" (Python, Java, C++, coding, software development)
-- "Critical Thinking" (problem solving, analytical thinking, logic)
-- "Systems Analysis" (system design, architecture, requirements analysis)
-- "Reading Comprehension" (technical documentation, research, reading)
-- "Active Listening" (communication, teamwork, collaboration)
-- "Troubleshooting" (debugging, issue resolution, error fixing)
-- "Complex Problem Solving" (algorithms, competitive programming, optimization)
-- "Systems Evaluation" (testing, performance evaluation, benchmarking)
-- "Mathematics" (statistics, discrete math, probability, calculus)
-- "Operations Analysis" (data analysis, business analysis, reporting)
-- "Monitoring" (project tracking, performance monitoring, dashboards)
-- "Judgment and Decision Making" (decision making, prioritization)
-- "Coordination" (project management, team coordination, agile)
-- "Writing" (documentation, technical writing, reports)
+LEVEL FROM SCORE:
+- 0-10 = fresher
+- 11-25 = junior
+- 26-45 = mid
+- 46+ = senior
 
-Proficiency levels:
-- "beginner" = knows basics, limited or no project experience
-- "intermediate" = used in real projects, solid understanding
-- "expert" = multiple complex projects, deep expertise
-
-Rules:
-1. Only include skills CLEARLY evidenced in the resume
-2. Use EXACTLY the O*NET skill names from the list above
-3. Do NOT invent skills not in the resume
-4. A student with ML projects and competitions = intermediate Programming
-5. Return ONLY valid JSON, nothing else
+Return ONLY this JSON:
+{{
+    "name": "full name",
+    "email": "email or null",
+    "skills": ["skill1", "skill2"],
+    "experience": {{
+        "total_years": 0,
+        "breakdown": [
+            {{
+                "company": "name",
+                "role": "title",
+                "type": "real_company or internship or college",
+                "duration_years": 0,
+                "points": 0
+            }}
+        ]
+    }},
+    "projects": [
+        {{
+            "name": "project name",
+            "type": "real_company or personal or college",
+            "scale": "users or null",
+            "technologies": ["tech1"],
+            "points": 0
+        }}
+    ],
+    "leadership": {{
+        "has_leadership": false,
+        "details": []
+    }},
+    "scoring_summary": {{
+        "experience_points": 0,
+        "project_points": 0,
+        "leadership_points": 0,
+        "total_points": 0,
+        "level": "fresher",
+        "level_reason": "reason here"
+    }}
+}}
 
 Resume:
-{raw_text}
+{resume_text}
 
-Return ONLY this exact JSON:
-{{
-    "name": "candidate full name",
-    "experience_years": 0,
-    "experience_level": "fresher",
-    "skills": [
-        {{
-            "skill": "O*NET skill name",
-            "level": "beginner/intermediate/expert",
-            "evidence": "what in resume shows this"
-        }}
-    ]
-}}
+Return ONLY JSON. No explanation. No markdown.
 """
 
-    response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
-        messages=[{"role": "user", "content": prompt}],
-        temperature=0.1
-    )
+    result = ask_ai(prompt)
+    result = _clean_json(result)
 
-    raw_output = response.choices[0].message.content
-    result = json.loads(_clean_json(raw_output))
-    return result
+    try:
+        return json.loads(result)
+    except json.JSONDecodeError:
+        return {
+            "name": "Unknown",
+            "email": None,
+            "skills": [],
+            "experience": {"total_years": 0, "breakdown": []},
+            "projects": [],
+            "leadership": {"has_leadership": False, "details": []},
+            "scoring_summary": {
+                "experience_points": 0,
+                "project_points": 0,
+                "leadership_points": 0,
+                "total_points": 0,
+                "level": "fresher",
+                "level_reason": "Could not parse resume"
+            }
+        }
 
+
+# ─────────────────────────────────────────────
+# FUNCTION 2: parse_jd
+# ─────────────────────────────────────────────
 
 def parse_jd(pdf_file) -> dict:
-    raw_text = _extract_text_from_pdf(pdf_file)
-    client = _get_client()
+    jd_text = _extract_text_from_pdf(pdf_file)
 
     prompt = f"""
-You are an expert HR analyst and job description parser.
+You are an expert HR analyst with 25 years experience.
+Analyze this job description carefully and return ONLY a JSON object.
 
-Analyze this job description and extract required skills.
-Map each skill to the closest O*NET standard skill name from this list:
+Map required skills to O*NET standard names based on role type:
 
-O*NET Standard Skill Names (use EXACTLY these names):
+For TECHNICAL roles (Software Developer, Data Scientist, ML Engineer, etc):
+ONLY use these technical skills — do NOT include soft skills:
 - "Programming" (Python, Java, C++, coding, software development)
-- "Critical Thinking" (problem solving, analytical thinking, logic)
 - "Systems Analysis" (system design, architecture, requirements analysis)
-- "Reading Comprehension" (technical documentation, research, reading)
-- "Active Listening" (communication, teamwork, collaboration)
 - "Troubleshooting" (debugging, issue resolution, error fixing)
-- "Complex Problem Solving" (algorithms, competitive programming, optimization)
-- "Systems Evaluation" (testing, performance evaluation, benchmarking)
+- "Complex Problem Solving" (algorithms, data structures, optimization)
+- "Systems Evaluation" (testing, model evaluation, benchmarking)
 - "Mathematics" (statistics, discrete math, probability, calculus)
-- "Operations Analysis" (data analysis, business analysis, reporting)
-- "Monitoring" (project tracking, performance monitoring)
-- "Judgment and Decision Making" (decision making, prioritization)
+- "Operations Analysis" (data analysis, ML, reporting)
+- "Critical Thinking" (analytical thinking, logic, reasoning)
+
+For BUSINESS roles (HR Manager, Marketing Manager, Financial Analyst, etc):
+ONLY use these business skills:
+- "Active Listening" (communication, teamwork, collaboration)
+- "Reading Comprehension" (documentation, research, reading)
+- "Writing" (documentation, technical writing, reports)
 - "Coordination" (project management, team coordination, agile)
-- "Writing" (documentation, technical writing)
+- "Judgment and Decision Making" (decision making, prioritization)
+- "Monitoring" (project tracking, performance monitoring)
+- "Management of Personnel Resources" (HR management, people management)
+- "Negotiation" (conflict resolution, negotiation skills)
 
-Required level based on job seniority:
-- Entry level (0-2 years) → "intermediate" for most skills
-- Mid level (2-5 years) → "intermediate" to "expert"
-- Senior level (5+ years) → "expert" for most skills
+For OPERATIONAL roles (Production Supervisor, Logistics Manager, etc):
+ONLY use these operational skills:
+- "Operations Analysis" (data analysis, operational analysis)
+- "Equipment Maintenance" (maintenance, equipment handling)
+- "Quality Control Analysis" (quality control, six sigma)
+- "Equipment Selection" (equipment management)
+- "Operation and Control" (production control, operations)
+- "Mathematics" (statistics, calculations)
 
-Rules:
-1. Map ALL required skills from the JD to O*NET names
-2. Use EXACTLY the O*NET skill names from the list above
-3. Set required level based on job seniority
-4. Return ONLY valid JSON, nothing else
+CRITICAL RULE: For technical roles like Software Developer, Data Engineer,
+ML Engineer — do NOT include Active Listening, Reading Comprehension,
+Writing, Coordination or any other soft skills in required_skills.
 
-Job Description:
-{raw_text}
-
-Return ONLY this exact JSON:
+Return this EXACT JSON:
 {{
     "job_title": "exact job title",
-    "company": "company name",
-    "experience_required": "X-Y years",
-    "required_skills": [
-        {{
-            "skill": "O*NET skill name",
-            "required_level": "beginner/intermediate/expert"
-        }}
-    ]
+    "company": "company name or null",
+    "required_skills": ["skill1", "skill2", "skill3"],
+    "preferred_skills": ["skill1", "skill2"],
+    "experience_needed": {{
+        "min_years": 0,
+        "max_years": 0,
+        "level": "fresher or junior or mid or senior"
+    }},
+    "tech_stack": ["Python", "AWS", "Docker"],
+    "responsibilities": ["responsibility 1"],
+    "education": "degree requirement or null",
+    "job_type": "full-time or part-time or contract"
 }}
+
+For level - NEVER return null:
+- intern or trainee or 0-1 years or fresh graduate = fresher
+- 1-3 years = junior
+- 3-6 years = mid
+- 6+ years or lead or architect = senior
+
+Job Description:
+{jd_text}
+
+Return ONLY JSON. No explanation. No markdown.
 """
 
-    response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
-        messages=[{"role": "user", "content": prompt}],
-        temperature=0.1
-    )
+    result = ask_ai(prompt)
+    result = _clean_json(result)
 
-    raw_output = response.choices[0].message.content
-    result = json.loads(_clean_json(raw_output))
-    return result
+    try:
+        return json.loads(result)
+    except json.JSONDecodeError:
+        return {
+            "job_title": "Unknown Role",
+            "company": None,
+            "required_skills": [],
+            "preferred_skills": [],
+            "experience_needed": {
+                "min_years": 0,
+                "max_years": 0,
+                "level": "mid"
+            },
+            "tech_stack": [],
+            "responsibilities": [],
+            "education": None,
+            "job_type": "full-time"
+        }
 
+
+# ─────────────────────────────────────────────
+# FUNCTION 3: analyze_skill_gap
+# ─────────────────────────────────────────────
 
 def analyze_skill_gap(resume_data: dict, jd_data: dict) -> dict:
-    """
-    Compare resume skills vs JD requirements
-    Returns skill gaps with current and required levels
-    """
+    resume_skills = resume_data.get("skills", [])
+    jd_required   = jd_data.get("required_skills", [])
+    jd_preferred  = jd_data.get("preferred_skills", [])
 
-    level_map = {
-        "beginner": 1,
-        "intermediate": 2,
-        "expert": 3
-    }
+    candidate_level_str = resume_data.get(
+        "scoring_summary", {}
+    ).get("level", "fresher")
 
-    # Build resume skill lookup
-    resume_skills = {}
-    for skill in resume_data.get("skills", []):
-        skill_name = skill["skill"].lower()
-        resume_skills[skill_name] = level_map.get(skill["level"], 0)
+    job_level_str = jd_data.get(
+        "experience_needed", {}
+    ).get("level", "junior")
 
-    gaps = []
-    matched = []
+    job_title    = jd_data.get("job_title", "")
+    is_technical = _is_technical_role(job_title)
 
-    for req in jd_data.get("required_skills", []):
-        skill_name = req["skill"]
-        required_level = level_map.get(req["required_level"], 2)
-        current_level = resume_skills.get(skill_name.lower(), 0)
+    # ── Filter non-technical skills from JD for technical roles ──
+    filtered_required = []
+    for skill in jd_required:
+        skill_lower = skill.lower()
+        if is_technical:
+            is_non_tech = any(nt in skill_lower for nt in NON_TECHNICAL_SKILLS)
+            if is_non_tech:
+                continue
+        filtered_required.append(skill)
 
-        if current_level < required_level:
-            gaps.append({
-                "skill": skill_name,
-                "current_level": current_level,
-                "required_level": required_level,
-                "gap_size": required_level - current_level
-            })
+    # ── Map resume skills to O*NET names ──────────────────────
+    mapped_resume_skills = set()
+    for skill in resume_skills:
+        skill_lower = skill.lower().strip()
+        if skill_lower in SKILL_MAPPING:
+            mapped_resume_skills.add(SKILL_MAPPING[skill_lower].lower())
         else:
-            matched.append(skill_name)
+            mapped_resume_skills.add(skill_lower)
 
-    # Sort by gap size — biggest gaps first
-    gaps.sort(key=lambda x: x["gap_size"], reverse=True)
+    # ── Use LLM for high level gap analysis ───────────────────
+    prompt = f"""
+You are an expert career counselor with 20 years experience.
 
-    # Calculate severity
-    total = len(jd_data.get("required_skills", []))
-    gap_ratio = len(gaps) / total if total > 0 else 0
+Analyze the skill gap between this candidate and job requirement.
 
-    if gap_ratio <= 0.3:
+CANDIDATE SKILLS: {resume_skills}
+CANDIDATE LEVEL: {candidate_level_str}
+JOB REQUIRED SKILLS: {filtered_required}
+JOB REQUIRED LEVEL: {job_level_str}
+
+Return ONLY this JSON:
+{{
+    "matching_skills": ["skill1", "skill2"],
+    "missing_required_skills": ["skill1", "skill2"],
+    "missing_preferred_skills": [],
+    "level_analysis": {{
+        "candidate_level": "{candidate_level_str}",
+        "job_required_level": "{job_level_str}",
+        "is_match": false,
+        "comment": "one line explanation"
+    }},
+    "match_score": 75,
+    "match_verdict": "Good Match or Partial Match or Poor Match",
+    "overall_advice": "2-3 lines of career advice"
+}}
+
+Return ONLY the JSON. No explanation. No markdown.
+"""
+
+    result = ask_ai(prompt)
+    result = _clean_json(result)
+
+    try:
+        gap_data = json.loads(result)
+    except json.JSONDecodeError:
+        gap_data = {
+            "matching_skills": [],
+            "missing_required_skills": filtered_required,
+            "missing_preferred_skills": [],
+            "level_analysis": {
+                "candidate_level": candidate_level_str,
+                "job_required_level": job_level_str,
+                "is_match": False,
+                "comment": "Could not analyze"
+            },
+            "match_score": 0,
+            "match_verdict": "Poor Match",
+            "overall_advice": "Please try again."
+        }
+
+    # Make sure all skill fields are lists
+    matching     = gap_data.get("matching_skills", [])
+    missing_req  = gap_data.get("missing_required_skills", [])
+    missing_pref = gap_data.get("missing_preferred_skills", [])
+
+    if isinstance(matching, dict):
+        matching = list(matching.values())
+    if isinstance(missing_req, dict):
+        missing_req = list(missing_req.values())
+    if isinstance(missing_pref, dict):
+        missing_pref = list(missing_pref.values())
+
+    matching     = [s if isinstance(s, str) else str(s) for s in matching]
+    missing_req  = [s if isinstance(s, str) else str(s) for s in missing_req]
+    missing_pref = [s if isinstance(s, str) else str(s) for s in missing_pref]
+
+    # ── Calculate match score ──────────────────────────────────
+    match_score = gap_data.get("match_score", 50)
+    if isinstance(match_score, str):
+        try:
+            match_score = int(match_score.replace("%", "").strip())
+        except:
+            match_score = 50
+
+    if match_score >= 70:
         gap_severity = "low"
-    elif gap_ratio <= 0.6:
+    elif match_score >= 40:
         gap_severity = "medium"
     else:
         gap_severity = "high"
 
+    # ── Convert to bo's gap format ─────────────────────────────
+    job_level_map = {
+        "fresher": 1,
+        "junior":  2,
+        "mid":     2,
+        "senior":  3
+    }
+    candidate_level_map = {
+        "fresher": 0,
+        "junior":  1,
+        "mid":     2,
+        "senior":  3
+    }
+
+    required_level  = job_level_map.get(job_level_str, 2)
+    candidate_level = candidate_level_map.get(candidate_level_str, 0)
+
+    bo_gaps       = []
+    final_matched = []
+
+    for skill in filtered_required:
+        skill_lower = skill.lower().strip()
+
+        # Double check filter for technical roles
+        if is_technical:
+            is_non_tech = any(nt in skill_lower for nt in NON_TECHNICAL_SKILLS)
+            if is_non_tech:
+                continue
+
+        # Check if candidate has this skill
+        # Use mapped skills as primary source of truth
+        # not LLM output which can be wrong
+        has_skill = skill_lower in mapped_resume_skills
+
+        if has_skill:
+            current_level = max(1, candidate_level)
+        else:
+            current_level = 0
+
+        gap_size = required_level - current_level
+
+        if gap_size <= 0:
+            final_matched.append(skill)
+        else:
+            bo_gaps.append({
+                "skill": skill,
+                "current_level": current_level,
+                "required_level": required_level,
+                "gap_size": gap_size
+            })
+
+    # Recalculate actual match percentage
+    total_skills = len(filtered_required)
+    if total_skills > 0:
+        actual_match_score = round(
+            (len(final_matched) / total_skills) * 100
+        )
+    else:
+        actual_match_score = 100
+
     return {
-        "candidate_name": resume_data.get("name", "Candidate"),
-        "job_title": jd_data.get("job_title", "Professional Role"),
-        "matched_skills": matched,
-        "gaps": gaps,
-        "gap_severity": gap_severity,
-        "total_required": total,
-        "total_gaps": len(gaps),
-        "total_matched": len(matched)
+        # Original LLM output
+        "matching_skills":          final_matched,
+        "missing_required_skills":  [g["skill"] for g in bo_gaps],
+        "missing_preferred_skills": missing_pref,
+        "level_analysis":           gap_data.get("level_analysis", {}),
+        "match_score":              actual_match_score,
+        "match_verdict":            gap_data.get("match_verdict", ""),
+        "overall_advice":           gap_data.get("overall_advice", ""),
+
+        # Fields for bo's pipeline
+        "gaps":           bo_gaps,
+        "matched_skills": final_matched,
+        "gap_severity":   gap_severity,
+        "job_title":      job_title,
+        "total_gaps":     len(bo_gaps),
+        "total_matched":  len(final_matched),
     }
