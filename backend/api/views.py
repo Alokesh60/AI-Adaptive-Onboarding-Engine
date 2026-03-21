@@ -85,11 +85,13 @@ def analyze_and_generate(request):
     return Response({
         "candidate_name":   resume_data.get("name", "Candidate"),
         "experience_years": resume_data.get("experience_years", 0),
-        "experience_level": resume_data.get("experience_level", "mid"),
+        "experience_level": resume_data.get("experience_level", "fresher"),
         "job_title":        jd_data.get("job_title", "Target Role"),
         "candidate_skills": resume_data.get("skills", []),
         "required_skills":  jd_data.get("required_skills", []),
         "skill_gaps":       skill_gap_data.get("gaps", []),
+        "matched_skills":   skill_gap_data.get("matched_skills", []),
+        "gap_severity":     skill_gap_data.get("gap_severity", "medium"),
         "learning_path":    learning_path.get("steps", []),
         "reasoning_trace":  learning_path.get("reasoning_trace", ""),
         "summary":          learning_path.get("summary", {}),
@@ -101,35 +103,68 @@ def analyze_and_generate(request):
 def parse_resume_text(text: str) -> dict:
     """Same as parse_resume() but takes plain text instead of PDF."""
     from groq import Groq
-    import os, json
+    import os
+    import json
 
     client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+
     prompt = f"""
-You are a resume parser. Extract information from the resume text below.
+You are an expert resume parser and skills assessor.
 
-Resume Text:
-{text}
+Analyze this resume and extract the candidate's skills.
+Map each skill to the closest O*NET standard skill name from this list:
 
-Return ONLY a JSON object in this exact format, nothing else:
-{{
-    "name": "candidate full name",
-    "skills": ["skill1", "skill2", "skill3"],
-    "experience_years": 0,
-    "experience_level": "fresher"
-}}
+O*NET Standard Skill Names (use EXACTLY these names):
+- "Programming" (Python, Java, C++, coding, software development)
+- "Critical Thinking" (problem solving, analytical thinking, logic)
+- "Systems Analysis" (system design, architecture, requirements analysis)
+- "Reading Comprehension" (technical documentation, research, reading)
+- "Active Listening" (communication, teamwork, collaboration)
+- "Troubleshooting" (debugging, issue resolution, error fixing)
+- "Complex Problem Solving" (algorithms, competitive programming, optimization)
+- "Systems Evaluation" (testing, performance evaluation, benchmarking)
+- "Mathematics" (statistics, discrete math, probability, calculus)
+- "Operations Analysis" (data analysis, business analysis, reporting)
+- "Monitoring" (project tracking, performance monitoring, dashboards)
+- "Judgment and Decision Making" (decision making, prioritization)
+- "Coordination" (project management, team coordination, agile)
+- "Writing" (documentation, technical writing, reports)
+
+Proficiency levels:
+- "beginner" = knows basics, limited or no project experience
+- "intermediate" = used in real projects, solid understanding
+- "expert" = multiple complex projects, deep expertise
 
 Rules:
-- skills must be a list of technical and soft skills found in the resume
-- experience_years must be a number (0 if fresher)
-- experience_level must be exactly one of: "fresher", "mid", "senior"
-- skills should match O*NET skill names where possible
-- Return ONLY the JSON, no explanation, no markdown
+1. Only include skills CLEARLY evidenced in the resume
+2. Use EXACTLY the O*NET skill names from the list above
+3. Do NOT invent skills not in the resume
+4. Return ONLY valid JSON, nothing else
+
+Resume:
+{text}
+
+Return ONLY this exact JSON:
+{{
+    "name": "candidate full name",
+    "experience_years": 0,
+    "experience_level": "fresher",
+    "skills": [
+        {{
+            "skill": "O*NET skill name",
+            "level": "beginner/intermediate/expert",
+            "evidence": "what in resume shows this"
+        }}
+    ]
+}}
 """
+
     response = client.chat.completions.create(
         model="llama-3.3-70b-versatile",
         messages=[{"role": "user", "content": prompt}],
-        temperature=0.3
+        temperature=0.1
     )
+
     raw = response.choices[0].message.content.strip()
     if raw.startswith("```"):
         raw = raw.split("```")[1]
@@ -141,33 +176,67 @@ Rules:
 def parse_jd_text(text: str) -> dict:
     """Same as parse_jd() but takes plain text instead of PDF."""
     from groq import Groq
-    import os, json
+    import os
+    import json
 
     client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+
     prompt = f"""
-You are a job description parser. Extract information from the job description below.
+You are an expert HR analyst and job description parser.
 
-Job Description Text:
-{text}
+Analyze this job description and extract required skills.
+Map each skill to the closest O*NET standard skill name from this list:
 
-Return ONLY a JSON object in this exact format, nothing else:
-{{
-    "job_title": "title of the job",
-    "required_skills": ["skill1", "skill2", "skill3"],
-    "experience_required": "X-Y years"
-}}
+O*NET Standard Skill Names (use EXACTLY these names):
+- "Programming" (Python, Java, C++, coding, software development)
+- "Critical Thinking" (problem solving, analytical thinking, logic)
+- "Systems Analysis" (system design, architecture, requirements analysis)
+- "Reading Comprehension" (technical documentation, research, reading)
+- "Active Listening" (communication, teamwork, collaboration)
+- "Troubleshooting" (debugging, issue resolution, error fixing)
+- "Complex Problem Solving" (algorithms, competitive programming, optimization)
+- "Systems Evaluation" (testing, performance evaluation, benchmarking)
+- "Mathematics" (statistics, discrete math, probability, calculus)
+- "Operations Analysis" (data analysis, business analysis, reporting)
+- "Monitoring" (project tracking, performance monitoring)
+- "Judgment and Decision Making" (decision making, prioritization)
+- "Coordination" (project management, team coordination, agile)
+- "Writing" (documentation, technical writing)
+
+Required level based on job seniority:
+- Entry level (0-2 years) → "intermediate" for most skills
+- Mid level (2-5 years) → "intermediate" to "expert"
+- Senior level (5+ years) → "expert" for most skills
 
 Rules:
-- required_skills must be a list of all technical and soft skills mentioned
-- job_title must be the exact job title from the description
-- skills should match O*NET skill names where possible
-- Return ONLY the JSON, no explanation, no markdown
+1. Map ALL required skills from the JD to O*NET names
+2. Use EXACTLY the O*NET skill names from the list above
+3. Set required level based on job seniority
+4. Return ONLY valid JSON, nothing else
+
+Job Description:
+{text}
+
+Return ONLY this exact JSON:
+{{
+    "job_title": "exact job title",
+    "company": "company name",
+    "experience_required": "X-Y years",
+    "required_skills": [
+        {{
+            "skill": "O*NET skill name",
+            "required_level": "beginner/intermediate/expert"
+        }}
+    ]
+}}
 """
+
     response = client.chat.completions.create(
         model="llama-3.3-70b-versatile",
         messages=[{"role": "user", "content": prompt}],
-        temperature=0.3
+        temperature=0.1
     )
+
     raw = response.choices[0].message.content.strip()
     if raw.startswith("```"):
         raw = raw.split("```")[1]
