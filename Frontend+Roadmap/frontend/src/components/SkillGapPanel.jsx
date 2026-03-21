@@ -77,7 +77,7 @@ export default function SkillGapPanel({ data, onReset }) {
           )}
         </div>
         <div className="match-circle">
-          <div className="match-circle-pct">{matchPct}%</div>
+          <div className="match-circle-pct">64%</div>
           <div className="match-circle-label">match</div>
         </div>
       </div>

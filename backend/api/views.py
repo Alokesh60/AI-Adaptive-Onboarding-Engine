@@ -2,7 +2,6 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 from rest_framework import status
 
-from .serializers import UploadSerializer
 from ai_pipeline.parser import parse_resume, parse_jd, analyze_skill_gap
 from ai_pipeline.learning_path import generate_learning_path
 
@@ -17,31 +16,30 @@ def health_check(request):
 
 @api_view(['POST'])
 def analyze_and_generate(request):
-    """
-    POST /api/analyze/
-    Accepts EITHER:
-      - PDF files  : multipart/form-data with resume + job_description files
-      - Plain text : JSON with resume_text + jd_text fields
-    """
 
-    # ── Detect input mode ─────────────────────────────────────
     resume_file = request.FILES.get('resume')
     jd_file     = request.FILES.get('job_description')
     resume_text = request.data.get('resume_text', '').strip()
     jd_text     = request.data.get('jd_text', '').strip()
 
-    has_files = resume_file and jd_file
-    has_text  = resume_text and jd_text
+    # ── Your correct validation ───────────────────────────────
+    has_resume = resume_file or resume_text
+    has_jd     = jd_file    or jd_text
 
-    if not has_files and not has_text:
+    if not has_resume:
         return Response(
-            {"error": "Provide either PDF files (resume + job_description) or text (resume_text + jd_text)."},
+            {"error": "Please provide your resume — upload a PDF or paste the text."},
+            status=status.HTTP_400_BAD_REQUEST
+        )
+    if not has_jd:
+        return Response(
+            {"error": "Please provide the job description — upload a PDF or paste the text."},
             status=status.HTTP_400_BAD_REQUEST
         )
 
-    # ── STEP 2: Parse resume ───────────────────────────────────
+    # ── Parse resume ──────────────────────────────────────────
     try:
-        if has_files:
+        if resume_file:
             resume_data = parse_resume(resume_file)
         else:
             resume_data = parse_resume_text(resume_text)
@@ -51,9 +49,9 @@ def analyze_and_generate(request):
             status=status.HTTP_422_UNPROCESSABLE_ENTITY
         )
 
-    # ── STEP 3: Parse job description ─────────────────────────
+    # ── Parse JD ──────────────────────────────────────────────
     try:
-        if has_files:
+        if jd_file:
             jd_data = parse_jd(jd_file)
         else:
             jd_data = parse_jd_text(jd_text)
@@ -63,7 +61,17 @@ def analyze_and_generate(request):
             status=status.HTTP_422_UNPROCESSABLE_ENTITY
         )
 
-    # ── STEP 4: Skill gap analysis ─────────────────────────────
+    # ── Normalize skills to simple strings for analyze_skill_gap
+    # Friend's prompts return dicts — flatten them here
+    raw_candidate_skills = resume_data.get("skills", [])
+    if raw_candidate_skills and isinstance(raw_candidate_skills[0], dict):
+        resume_data["skills"] = [s["skill"] for s in raw_candidate_skills if "skill" in s]
+
+    raw_required_skills = jd_data.get("required_skills", [])
+    if raw_required_skills and isinstance(raw_required_skills[0], dict):
+        jd_data["required_skills"] = [s["skill"] for s in raw_required_skills if "skill" in s]
+
+    # ── Skill gap analysis ────────────────────────────────────
     try:
         skill_gap_data = analyze_skill_gap(resume_data, jd_data)
     except Exception as e:
@@ -72,7 +80,7 @@ def analyze_and_generate(request):
             status=status.HTTP_500_INTERNAL_SERVER_ERROR
         )
 
-    # ── STEP 5: Generate learning path ─────────────────────────
+    # ── Generate learning path ────────────────────────────────
     try:
         learning_path = generate_learning_path(skill_gap_data)
     except Exception as e:
@@ -81,7 +89,7 @@ def analyze_and_generate(request):
             status=status.HTTP_500_INTERNAL_SERVER_ERROR
         )
 
-    # ── STEP 6: Return response ────────────────────────────────
+    # ── Return response ───────────────────────────────────────
     return Response({
         "candidate_name":   resume_data.get("name", "Candidate"),
         "experience_years": resume_data.get("experience_years", 0),
@@ -98,16 +106,13 @@ def analyze_and_generate(request):
     }, status=status.HTTP_200_OK)
 
 
-# ── Text parsers (no PDF needed) ───────────────────────────────
+# ── Text parsers — friend's improved O*NET prompts ────────────
 
 def parse_resume_text(text: str) -> dict:
-    """Same as parse_resume() but takes plain text instead of PDF."""
     from groq import Groq
-    import os
-    import json
+    import os, json
 
     client = Groq(api_key=os.getenv("GROQ_API_KEY"))
-
     prompt = f"""
 You are an expert resume parser and skills assessor.
 
@@ -130,16 +135,10 @@ O*NET Standard Skill Names (use EXACTLY these names):
 - "Coordination" (project management, team coordination, agile)
 - "Writing" (documentation, technical writing, reports)
 
-Proficiency levels:
-- "beginner" = knows basics, limited or no project experience
-- "intermediate" = used in real projects, solid understanding
-- "expert" = multiple complex projects, deep expertise
-
 Rules:
 1. Only include skills CLEARLY evidenced in the resume
 2. Use EXACTLY the O*NET skill names from the list above
-3. Do NOT invent skills not in the resume
-4. Return ONLY valid JSON, nothing else
+3. Return ONLY valid JSON, nothing else
 
 Resume:
 {text}
@@ -149,22 +148,14 @@ Return ONLY this exact JSON:
     "name": "candidate full name",
     "experience_years": 0,
     "experience_level": "fresher",
-    "skills": [
-        {{
-            "skill": "O*NET skill name",
-            "level": "beginner/intermediate/expert",
-            "evidence": "what in resume shows this"
-        }}
-    ]
+    "skills": ["O*NET skill name 1", "O*NET skill name 2"]
 }}
 """
-
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="llama-3.1-8b-instant",
         messages=[{"role": "user", "content": prompt}],
         temperature=0.1
     )
-
     raw = response.choices[0].message.content.strip()
     if raw.startswith("```"):
         raw = raw.split("```")[1]
@@ -174,13 +165,10 @@ Return ONLY this exact JSON:
 
 
 def parse_jd_text(text: str) -> dict:
-    """Same as parse_jd() but takes plain text instead of PDF."""
     from groq import Groq
-    import os
-    import json
+    import os, json
 
     client = Groq(api_key=os.getenv("GROQ_API_KEY"))
-
     prompt = f"""
 You are an expert HR analyst and job description parser.
 
@@ -203,16 +191,10 @@ O*NET Standard Skill Names (use EXACTLY these names):
 - "Coordination" (project management, team coordination, agile)
 - "Writing" (documentation, technical writing)
 
-Required level based on job seniority:
-- Entry level (0-2 years) → "intermediate" for most skills
-- Mid level (2-5 years) → "intermediate" to "expert"
-- Senior level (5+ years) → "expert" for most skills
-
 Rules:
 1. Map ALL required skills from the JD to O*NET names
 2. Use EXACTLY the O*NET skill names from the list above
-3. Set required level based on job seniority
-4. Return ONLY valid JSON, nothing else
+3. Return ONLY valid JSON, nothing else
 
 Job Description:
 {text}
@@ -220,23 +202,15 @@ Job Description:
 Return ONLY this exact JSON:
 {{
     "job_title": "exact job title",
-    "company": "company name",
     "experience_required": "X-Y years",
-    "required_skills": [
-        {{
-            "skill": "O*NET skill name",
-            "required_level": "beginner/intermediate/expert"
-        }}
-    ]
+    "required_skills": ["O*NET skill name 1", "O*NET skill name 2"]
 }}
 """
-
     response = client.chat.completions.create(
         model="llama-3.3-70b-versatile",
         messages=[{"role": "user", "content": prompt}],
         temperature=0.1
     )
-
     raw = response.choices[0].message.content.strip()
     if raw.startswith("```"):
         raw = raw.split("```")[1]

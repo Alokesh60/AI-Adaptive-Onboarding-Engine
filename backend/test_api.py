@@ -19,7 +19,6 @@ with open("resume.pdf", "rb") as resume, \
 print("Status Code:", response.status_code)
 print("=" * 50)
 
-# Pretty print the response
 try:
     data = response.json()
     print(json.dumps(data, indent=2))
