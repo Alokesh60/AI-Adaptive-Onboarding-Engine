@@ -61,8 +61,11 @@ Rules:
 1. ONLY recommend courses from the list above
 2. Order steps from most fundamental to most advanced
 3. Prerequisites must always come before dependent skills
-4. Skip any skill the candidate already has (current_level > 0 means they have some knowledge)
+4. Skip any skill the candidate already has (current_level > 0)
 5. For each step, pick exactly ONE course from the list
+6. NEVER recommend the same course twice
+7. For prerequisite skills (auto_added: true), ONLY recommend the beginner course — do NOT add intermediate unless required_level > 1
+8. Keep the total number of steps as small as possible — only include what is strictly necessary
 
 Return ONLY a valid JSON array with this exact structure, 
 nothing else, no explanation, no markdown:
@@ -127,7 +130,9 @@ def print_learning_path(learning_path, job_title):
         print(f"  Skill    : {step['skill']}")
         print(f"  Level    : {step['level']}")
         print(f"  Duration : {step['duration_weeks']} week(s)")
-        print(f"  Link     : {step['link']}")
+        resources = step.get("resources", [])
+        link = resources[0]["link"] if resources else step.get("link", "N/A")
+        print(f"  Link     : {link}")
         print(f"  Reason   : {step['reason']}")
         total_weeks += step.get("duration_weeks", 0)
 

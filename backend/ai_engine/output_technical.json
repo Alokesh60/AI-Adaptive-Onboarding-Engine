@@ -7,7 +7,7 @@
     "prerequisites_added": 2,
     "total_steps": 9,
     "total_weeks": 16,
-    "skill_gap_summary": "The candidate has significant skill gaps, totaling 7 levels across three key areas, with the largest gaps in Programming and Complex Problem Solving."
+    "skill_gap_summary": "The candidate has significant skill gaps, totaling 7 levels across three key areas, with the largest gaps in Programming and Troubleshooting, requiring substantial development to meet the required levels."
   },
   "skill_gaps": [
     {
@@ -31,70 +31,70 @@
   ],
   "expanded_gaps": [
     {
+      "skill": "Critical Thinking",
+      "current_level": 0,
+      "required_level": 1,
+      "gap_size": 1,
+      "auto_added": true,
+      "reason": "Prerequisite automatically added for learning path"
+    },
+    {
+      "skill": "Systems Analysis",
+      "current_level": 0,
+      "required_level": 1,
+      "gap_size": 1,
+      "auto_added": true,
+      "reason": "Prerequisite automatically added for learning path"
+    },
+    {
       "skill": "Programming",
       "current_level": 0,
       "required_level": 3,
       "gap_size": 3
     },
     {
-      "skill": "Critical Thinking",
+      "skill": "Troubleshooting",
       "current_level": 0,
-      "required_level": 1,
-      "gap_size": 1,
-      "auto_added": true,
-      "reason": "Prerequisite automatically added for learning path"
-    },
-    {
-      "skill": "Systems Analysis",
-      "current_level": 0,
-      "required_level": 1,
-      "gap_size": 1,
-      "auto_added": true,
-      "reason": "Prerequisite automatically added for learning path"
+      "required_level": 2,
+      "gap_size": 2
     },
     {
       "skill": "Complex Problem Solving",
       "current_level": 1,
       "required_level": 3,
       "gap_size": 2
-    },
-    {
-      "skill": "Troubleshooting",
-      "current_level": 0,
-      "required_level": 2,
-      "gap_size": 2
     }
   ],
   "learning_path": [
     {
       "step_number": 1,
-      "course_id": 7,
-      "course_title": "Programming - Fundamentals",
-      "skill": "Programming",
-      "level": "beginner",
-      "duration_weeks": 1,
-      "link": "https://www.coursera.org/specializations/python",
-      "reason": "Programming is the most fundamental skill required for a Software Developer and the candidate has no prior knowledge of it."
-    },
-    {
-      "step_number": 2,
       "course_id": 4,
       "course_title": "Critical Thinking - Fundamentals",
       "skill": "Critical Thinking",
       "level": "beginner",
       "duration_weeks": 1,
-      "link": "https://www.coursera.org/learn/critical-thinking-skills",
-      "reason": "Critical Thinking is a prerequisite skill and the candidate has no prior knowledge of it, so it should be addressed after Programming fundamentals."
+      "link": "https://www.khanacademy.org/computing",
+      "reason": "Prerequisite skill with current level 0, requires beginner course"
     },
     {
-      "step_number": 3,
+      "step_number": 2,
       "course_id": 16,
       "course_title": "Systems Analysis - Fundamentals",
       "skill": "Systems Analysis",
       "level": "beginner",
       "duration_weeks": 1,
-      "link": "https://www.coursera.org/learn/systems-thinking",
-      "reason": "Systems Analysis is also a prerequisite skill and the candidate has no prior knowledge of it, so it should be addressed after Critical Thinking."
+      "link": "https://www.youtube.com/watch?v=FzKnlJ0OIOU",
+      "reason": "Prerequisite skill with current level 0, requires beginner course"
+    },
+    {
+      "step_number": 3,
+      "course_id": 7,
+      "course_title": "Programming - Fundamentals",
+      "skill": "Programming",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.khanacademy.org/computing/intro-to-python-fundamentals",
+      "reason": "Programming skill with current level 0, requires beginner course"
     },
     {
       "step_number": 4,
@@ -103,48 +103,48 @@
       "skill": "Programming",
       "level": "intermediate",
       "duration_weeks": 2,
-      "link": "https://www.coursera.org/specializations/python",
-      "reason": "The candidate needs to improve their Programming skills to the required level, and an intermediate course is the next logical step."
+      "link": "https://www.udemy.com/course/complete-python-bootcamp",
+      "reason": "Programming skill requires intermediate level to reach required level 3"
     },
     {
       "step_number": 5,
-      "course_id": 34,
-      "course_title": "Troubleshooting - Fundamentals",
-      "skill": "Troubleshooting",
-      "level": "beginner",
-      "duration_weeks": 1,
-      "link": "https://www.coursera.org/search?query=Troubleshooting",
-      "reason": "The candidate has no prior knowledge of Troubleshooting, so a fundamental course is necessary."
-    },
-    {
-      "step_number": 6,
-      "course_id": 26,
-      "course_title": "Complex Problem Solving - Intermediate",
-      "skill": "Complex Problem Solving",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/learn/problem-solving",
-      "reason": "The candidate has some knowledge of Complex Problem Solving but needs to improve it to the required level, so an intermediate course is the next logical step."
-    },
-    {
-      "step_number": 7,
       "course_id": 9,
       "course_title": "Programming - Advanced",
       "skill": "Programming",
       "level": "expert",
       "duration_weeks": 3,
-      "link": "https://www.coursera.org/specializations/python",
-      "reason": "The candidate needs to further improve their Programming skills to the required level, and an advanced course is the final step."
+      "link": "https://www.edx.org/learn/computer-programming",
+      "reason": "Programming skill requires advanced level to reach required level 3"
     },
     {
-      "step_number": 8,
+      "step_number": 6,
+      "course_id": 34,
+      "course_title": "Troubleshooting - Fundamentals",
+      "skill": "Troubleshooting",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.youtube.com/watch?v=3RjQoifQKqg",
+      "reason": "Troubleshooting skill with current level 0, requires beginner course"
+    },
+    {
+      "step_number": 7,
       "course_id": 35,
       "course_title": "Troubleshooting - Intermediate",
       "skill": "Troubleshooting",
       "level": "intermediate",
       "duration_weeks": 2,
-      "link": "https://www.coursera.org/search?query=Troubleshooting",
-      "reason": "The candidate needs to further improve their Troubleshooting skills to the required level, and an intermediate course is the next logical step."
+      "link": "https://www.coursera.org/professional-certificates/google-it-support",
+      "reason": "Troubleshooting skill requires intermediate level to reach required level 2"
+    },
+    {
+      "step_number": 8,
+      "course_id": 26,
+      "course_title": "Complex Problem Solving - Intermediate",
+      "skill": "Complex Problem Solving",
+      "level": "intermediate",
+      "duration_weeks": 2,
+      "link": "https://www.coursera.org/learn/creative-problem-solving",
+      "reason": "Complex Problem Solving skill requires intermediate level to progress towards required level 3"
     },
     {
       "step_number": 9,
@@ -153,9 +153,9 @@
       "skill": "Complex Problem Solving",
       "level": "expert",
       "duration_weeks": 3,
-      "link": "https://www.coursera.org/learn/problem-solving",
-      "reason": "The candidate needs to further improve their Complex Problem Solving skills to the required level, and an advanced course is the final step."
+      "link": "https://www.edx.org/learn/problem-solving",
+      "reason": "Complex Problem Solving skill requires advanced level to reach required level 3"
     }
   ],
-  "reasoning_trace": "The candidate is currently missing essential skills in Programming, Troubleshooting, and Complex Problem Solving, with significant gaps in these areas, as well as lacking Critical Thinking and Systems Analysis skills, which were automatically added as prerequisites to ensure a comprehensive learning foundation. These prerequisite skills were added because they are fundamental to the role of a Software Developer, with Critical Thinking enabling the candidate to approach problems in a logical and methodical way, and Systems Analysis allowing them to understand the intricacies of complex systems. The personalized learning path is ordered to first establish a foundation in Programming, Critical Thinking, and Systems Analysis, before progressing to more advanced topics, ensuring a solid understanding of each skill before building upon it. This tailored approach is more efficient than a generic onboarding program, as it addresses the candidate's specific skill gaps and provides a logical progression of skills, resulting in a more effective use of time and resources. Upon completion of the 16-week learning path, the candidate will be capable of designing, developing, and troubleshooting software systems, as well as analyzing complex problems and applying critical thinking skills to resolve them. By following this structured learning path, the candidate will possess the necessary skills to excel in the role of a Software Developer."
+  "reasoning_trace": "The candidate is currently missing essential skills such as Programming, Troubleshooting, and Complex Problem Solving, with significant gaps in these areas, as well as Critical Thinking and Systems Analysis, which were automatically added as prerequisites to ensure a solid foundation for the learning path. These prerequisite skills were added because they are fundamental to the role of a Software Developer, and possessing them is crucial for successful progression through the subsequent steps. The learning path is ordered to first establish a foundation in Critical Thinking and Systems Analysis, followed by a progression from beginner to expert in Programming, and then addressing Troubleshooting and Complex Problem Solving, allowing the candidate to build upon previously acquired skills. This personalized learning path is more efficient than a generic onboarding because it addresses the candidate's specific skill gaps and provides a tailored approach to learning, resulting in a total duration of 16 weeks. Upon completion, the candidate will be capable of applying critical thinking and systems analysis to complex problems, programming with expertise, and troubleshooting with intermediate to advanced skills, ultimately possessing the necessary skills to excel as a Software Developer. By following this structured approach, the candidate will be well-equipped to tackle the demands of the role and make meaningful contributions to the organization."
 }

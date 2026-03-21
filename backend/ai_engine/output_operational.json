@@ -5,7 +5,7 @@
     "original_gaps": 3,
     "expanded_gaps": 13,
     "prerequisites_added": 10,
-    "total_steps": 12,
+    "total_steps": 14,
     "total_weeks": 17,
     "skill_gap_summary": "The candidate has significant skill gaps in Operation and Control, Equipment Maintenance, and Quality Control Analysis, with a total gap size of 6 across these three critical areas."
   },
@@ -31,39 +31,15 @@
   ],
   "expanded_gaps": [
     {
-      "skill": "Critical Thinking",
-      "current_level": 0,
-      "required_level": 1,
-      "gap_size": 1,
-      "auto_added": true,
-      "reason": "Prerequisite automatically added for learning path"
-    },
-    {
-      "skill": "Reading Comprehension",
-      "current_level": 0,
-      "required_level": 1,
-      "gap_size": 1,
-      "auto_added": true,
-      "reason": "Prerequisite automatically added for learning path"
-    },
-    {
-      "skill": "Monitoring",
-      "current_level": 0,
-      "required_level": 1,
-      "gap_size": 1,
-      "auto_added": true,
-      "reason": "Prerequisite automatically added for learning path"
-    },
-    {
-      "skill": "Operation Monitoring",
-      "current_level": 0,
-      "required_level": 1,
-      "gap_size": 1,
-      "auto_added": true,
-      "reason": "Prerequisite automatically added for learning path"
-    },
-    {
       "skill": "Mathematics",
+      "current_level": 0,
+      "required_level": 1,
+      "gap_size": 1,
+      "auto_added": true,
+      "reason": "Prerequisite automatically added for learning path"
+    },
+    {
+      "skill": "Critical Thinking",
       "current_level": 0,
       "required_level": 1,
       "gap_size": 1,
@@ -95,18 +71,6 @@
       "reason": "Prerequisite automatically added for learning path"
     },
     {
-      "skill": "Operation and Control",
-      "current_level": 0,
-      "required_level": 2,
-      "gap_size": 2
-    },
-    {
-      "skill": "Quality Control Analysis",
-      "current_level": 1,
-      "required_level": 3,
-      "gap_size": 2
-    },
-    {
       "skill": "Programming",
       "current_level": 0,
       "required_level": 1,
@@ -116,6 +80,28 @@
     },
     {
       "skill": "Troubleshooting",
+      "current_level": 0,
+      "required_level": 1,
+      "gap_size": 1,
+      "auto_added": true,
+      "reason": "Prerequisite automatically added for learning path"
+    },
+    {
+      "skill": "Quality Control Analysis",
+      "current_level": 1,
+      "required_level": 3,
+      "gap_size": 2
+    },
+    {
+      "skill": "Reading Comprehension",
+      "current_level": 0,
+      "required_level": 1,
+      "gap_size": 1,
+      "auto_added": true,
+      "reason": "Prerequisite automatically added for learning path"
+    },
+    {
+      "skill": "Monitoring",
       "current_level": 0,
       "required_level": 1,
       "gap_size": 1,
@@ -127,58 +113,72 @@
       "current_level": 0,
       "required_level": 2,
       "gap_size": 2
+    },
+    {
+      "skill": "Operation Monitoring",
+      "current_level": 0,
+      "required_level": 1,
+      "gap_size": 1,
+      "auto_added": true,
+      "reason": "Prerequisite automatically added for learning path"
+    },
+    {
+      "skill": "Operation and Control",
+      "current_level": 0,
+      "required_level": 2,
+      "gap_size": 2
     }
   ],
   "learning_path": [
     {
       "step_number": 1,
+      "course_id": 109,
+      "course_title": "Mathematics - Fundamentals",
+      "skill": "Mathematics",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.khanacademy.org/math",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
+    },
+    {
+      "step_number": 2,
       "course_id": 4,
       "course_title": "Critical Thinking - Fundamentals",
       "skill": "Critical Thinking",
       "level": "beginner",
       "duration_weeks": 1,
-      "link": "https://www.coursera.org/learn/critical-thinking-skills",
-      "reason": "Critical Thinking is a fundamental skill and a prerequisite for other skills"
-    },
-    {
-      "step_number": 2,
-      "course_id": 1,
-      "course_title": "Reading Comprehension - Fundamentals",
-      "skill": "Reading Comprehension",
-      "level": "beginner",
-      "duration_weeks": 1,
-      "link": "https://www.coursera.org/learn/communication-skills",
-      "reason": "Reading Comprehension is a fundamental skill and a prerequisite for other skills"
+      "link": "https://www.khanacademy.org/computing",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
     },
     {
       "step_number": 3,
-      "course_id": 37,
-      "course_title": "Monitoring - Fundamentals",
-      "skill": "Monitoring",
-      "level": "beginner",
-      "duration_weeks": 1,
-      "link": "https://www.coursera.org/learn/project-management-foundations",
-      "reason": "Monitoring is a fundamental skill and a prerequisite for other skills"
-    },
-    {
-      "step_number": 4,
       "course_id": 16,
       "course_title": "Systems Analysis - Fundamentals",
       "skill": "Systems Analysis",
       "level": "beginner",
       "duration_weeks": 1,
-      "link": "https://www.coursera.org/learn/systems-thinking",
-      "reason": "Systems Analysis is a fundamental skill and a prerequisite for other skills"
+      "link": "https://www.youtube.com/watch?v=FzKnlJ0OIOU",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
     },
     {
-      "step_number": 5,
+      "step_number": 4,
       "course_id": 97,
       "course_title": "Operations Analysis - Fundamentals",
       "skill": "Operations Analysis",
       "level": "beginner",
       "duration_weeks": 1,
-      "link": "https://www.coursera.org/learn/operations-management",
-      "reason": "Operations Analysis is a fundamental skill and a prerequisite for other skills"
+      "link": "https://www.youtube.com/results?search_query=operations+analysis+basics",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
+    },
+    {
+      "step_number": 5,
+      "course_id": 112,
+      "course_title": "Equipment Selection - Fundamentals",
+      "skill": "Equipment Selection",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.youtube.com/results?search_query=industrial+equipment+selection",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
     },
     {
       "step_number": 6,
@@ -187,8 +187,8 @@
       "skill": "Programming",
       "level": "beginner",
       "duration_weeks": 1,
-      "link": "https://www.coursera.org/specializations/python",
-      "reason": "Programming is a fundamental skill and a prerequisite for other skills"
+      "link": "https://www.khanacademy.org/computing/intro-to-python-fundamentals",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
     },
     {
       "step_number": 7,
@@ -197,59 +197,79 @@
       "skill": "Troubleshooting",
       "level": "beginner",
       "duration_weeks": 1,
-      "link": "https://www.coursera.org/search?query=Troubleshooting",
-      "reason": "Troubleshooting is a fundamental skill and a prerequisite for other skills"
+      "link": "https://www.youtube.com/watch?v=3RjQoifQKqg",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
     },
     {
       "step_number": 8,
-      "course_id": 17,
-      "course_title": "Systems Analysis - Intermediate",
-      "skill": "Systems Analysis",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/learn/systems-thinking",
-      "reason": "Systems Analysis is a prerequisite for Quality Control Analysis and needs to be at an intermediate level"
+      "course_id": 1,
+      "course_title": "Reading Comprehension - Fundamentals",
+      "skill": "Reading Comprehension",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.khanacademy.org/ela",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
     },
     {
       "step_number": 9,
-      "course_id": 98,
-      "course_title": "Operations Analysis - Intermediate",
-      "skill": "Operations Analysis",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/learn/operations-management",
-      "reason": "Operations Analysis is a prerequisite for Quality Control Analysis and needs to be at an intermediate level"
+      "course_id": 37,
+      "course_title": "Monitoring - Fundamentals",
+      "skill": "Monitoring",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.youtube.com/results?search_query=project+monitoring+basics",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
     },
     {
       "step_number": 10,
-      "course_id": 38,
-      "course_title": "Monitoring - Intermediate",
-      "skill": "Monitoring",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/learn/project-management-foundations",
-      "reason": "Monitoring is a prerequisite for Operation and Control and needs to be at an intermediate level"
+      "course_id": 115,
+      "course_title": "Operation and Control - Fundamentals",
+      "skill": "Operation and Control",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.youtube.com/results?search_query=operations+control+basics",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
     },
     {
       "step_number": 11,
-      "course_id": 8,
-      "course_title": "Programming - Intermediate",
-      "skill": "Programming",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/specializations/python",
-      "reason": "Programming is a prerequisite for Equipment Maintenance and needs to be at an intermediate level"
+      "course_id": 121,
+      "course_title": "Equipment Maintenance - Fundamentals",
+      "skill": "Equipment Maintenance",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.youtube.com/results?search_query=equipment+maintenance+basics",
+      "reason": "Prerequisite skill with current level 0, requiring beginner course"
     },
     {
       "step_number": 12,
-      "course_id": 35,
-      "course_title": "Troubleshooting - Intermediate",
-      "skill": "Troubleshooting",
+      "course_id": 119,
+      "course_title": "Quality Control Analysis - Intermediate",
+      "skill": "Quality Control Analysis",
       "level": "intermediate",
       "duration_weeks": 2,
-      "link": "https://www.coursera.org/search?query=Troubleshooting",
-      "reason": "Troubleshooting is a prerequisite for Equipment Maintenance and needs to be at an intermediate level"
+      "link": "https://www.coursera.org/learn/six-sigma-principles",
+      "reason": "Skill requires intermediate level, current level is 1"
+    },
+    {
+      "step_number": 13,
+      "course_id": 122,
+      "course_title": "Equipment Maintenance - Intermediate",
+      "skill": "Equipment Maintenance",
+      "level": "intermediate",
+      "duration_weeks": 2,
+      "link": "https://www.coursera.org/learn/maintenance-management",
+      "reason": "Skill requires intermediate level, current level is 0"
+    },
+    {
+      "step_number": 14,
+      "course_id": 116,
+      "course_title": "Operation and Control - Intermediate",
+      "skill": "Operation and Control",
+      "level": "intermediate",
+      "duration_weeks": 2,
+      "link": "https://www.coursera.org/learn/operations-management",
+      "reason": "Skill requires intermediate level, current level is 0"
     }
   ],
-  "reasoning_trace": "The candidate is currently missing essential skills such as Operation and Control, Equipment Maintenance, and Quality Control Analysis, with significant gaps in these areas. Certain prerequisite skills like Critical Thinking, Reading Comprehension, and Monitoring were automatically added to the learning path as they are fundamental to understanding and applying the more advanced skills required for the Production Supervisor role. The learning path is ordered to first establish a foundation in critical thinking, analysis, and programming, and then build upon these skills with more advanced training, allowing for a logical progression and reinforcement of knowledge. This personalized learning path is more efficient than a generic onboarding program as it targets the candidate's specific skill gaps and provides a tailored approach to development, resulting in a total duration of 17 weeks. Upon completion, the candidate will be capable of effectively monitoring and controlling operations, analyzing systems and quality control, and troubleshooting issues, ultimately possessing the necessary skills to excel as a Production Supervisor. The structured approach ensures that the candidate develops a comprehensive understanding of the required skills, enabling them to make informed decisions and drive results in their new role."
+  "reasoning_trace": "The candidate is currently missing essential skills such as Operation and Control, Equipment Maintenance, and Quality Control Analysis, with significant gaps in these areas, as well as a lack of foundational skills like Mathematics, Critical Thinking, and Systems Analysis. The prerequisite skills, including Reading Comprehension, Monitoring, and Troubleshooting, were automatically added to the learning path as they are fundamental to the role of Production Supervisor and provide a necessary foundation for more advanced skills. The learning path is ordered to first establish a strong foundation in critical thinking and analytical skills, followed by more specialized skills like Equipment Selection and Programming, and finally progressing to intermediate-level training in Operation and Control, Equipment Maintenance, and Quality Control Analysis. This personalized learning path is more efficient than a generic onboarding program as it addresses the candidate's specific skill gaps and provides a tailored approach to learning, allowing them to progress at a pace that is optimized for their needs. Upon completion of the 17-week learning path, the candidate will be capable of effectively monitoring and controlling production operations, maintaining equipment, and analyzing quality control data, making them a competent Production Supervisor. By following this structured learning path, the candidate will acquire the necessary skills and knowledge to excel in their role and contribute to the organization's success."
 }

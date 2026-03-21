@@ -6,8 +6,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Khan Academy",
+        "title": "Reading and Comprehension",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "YouTube",
+        "title": "Reading Comprehension Tips",
+        "link": "https://www.youtube.com/watch?v=xHMDOuYSAaE",
+        "type": "free video"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "English Reading Skills",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 2,
@@ -16,8 +34,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Academic English Reading",
+        "link": "https://www.coursera.org/learn/academic-english",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Speed Reading Mastery",
+        "link": "https://www.udemy.com/course/speed-reading",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Communication Skills",
+        "link": "https://www.coursera.org/learn/communication-skills",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 3,
@@ -26,8 +62,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Reading and Analysis",
+        "link": "https://www.edx.org/learn/reading",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Business Reading Skills",
+        "link": "https://www.linkedin.com/learning/topics/reading-comprehension",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Critical Reading Skills",
+        "link": "https://www.edx.org/learn/critical-thinking",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 4,
@@ -36,8 +90,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/critical-thinking-skills"
+    "resources": [
+      {
+        "platform": "Khan Academy",
+        "title": "Logic and Reasoning",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "YouTube",
+        "title": "Critical Thinking Basics",
+        "link": "https://www.youtube.com/watch?v=Cum3k-Wglfw",
+        "type": "free video"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Think Like a Programmer",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 5,
@@ -46,8 +118,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/critical-thinking-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Critical Thinking Skills",
+        "link": "https://www.coursera.org/learn/critical-thinking-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Master Critical Thinking",
+        "link": "https://www.udemy.com/course/critical-thinking",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Problem Solving Skills",
+        "link": "https://www.coursera.org/learn/problem-solving",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 6,
@@ -56,8 +146,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/critical-thinking-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Critical Thinking",
+        "link": "https://www.edx.org/learn/critical-thinking",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Strategic Thinking",
+        "link": "https://www.linkedin.com/learning/topics/strategic-thinking",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Decision Making and Scenarios",
+        "link": "https://www.edx.org/learn/decision-making",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 7,
@@ -66,8 +174,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/specializations/python"
+    "resources": [
+      {
+        "platform": "Khan Academy",
+        "title": "Intro to Programming",
+        "link": "https://www.khanacademy.org/computing/intro-to-python-fundamentals",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Python Full Course",
+        "link": "https://www.freecodecamp.org/learn/scientific-computing-with-python",
+        "type": "interactive"
+      },
+      {
+        "platform": "YouTube",
+        "title": "Python for Beginners - Mosh",
+        "link": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+        "type": "free video"
+      }
+    ]
   },
   {
     "id": 8,
@@ -76,8 +202,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/specializations/python"
+    "resources": [
+      {
+        "platform": "Udemy",
+        "title": "Complete Python Bootcamp",
+        "link": "https://www.udemy.com/course/complete-python-bootcamp",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Python for Everybody",
+        "link": "https://www.coursera.org/specializations/python",
+        "type": "video course"
+      },
+      {
+        "platform": "Kaggle",
+        "title": "Python Course",
+        "link": "https://www.kaggle.com/learn/python",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 9,
@@ -86,8 +230,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/specializations/python"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Python Programming",
+        "link": "https://www.edx.org/learn/computer-programming",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Python Advanced Topics",
+        "link": "https://www.linkedin.com/learning/topics/python",
+        "type": "professional course"
+      },
+      {
+        "platform": "GitHub",
+        "title": "Real Python Projects",
+        "link": "https://github.com/topics/python",
+        "type": "hands-on projects"
+      }
+    ]
   },
   {
     "id": 10,
@@ -96,8 +258,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Systems+Evaluation"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Systems Evaluation Intro",
+        "link": "https://www.youtube.com/results?search_query=systems+evaluation+basics",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Evaluating Systems",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "System Design Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 11,
@@ -106,8 +286,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Systems+Evaluation"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Systems Thinking",
+        "link": "https://www.coursera.org/learn/systems-thinking",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Systems Evaluation Methods",
+        "link": "https://www.udemy.com/course/systems-analysis-and-design",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Business Systems Analysis",
+        "link": "https://www.coursera.org/learn/business-analysis",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 12,
@@ -116,8 +314,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Systems+Evaluation"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Systems Engineering",
+        "link": "https://www.edx.org/learn/systems-engineering",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Systems Evaluation Expert",
+        "link": "https://www.linkedin.com/learning/topics/systems-analysis",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Enterprise Architecture",
+        "link": "https://www.edx.org/learn/enterprise-architecture",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 13,
@@ -126,8 +342,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Active Listening Skills",
+        "link": "https://www.youtube.com/watch?v=rzsVh8YwZEQ",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Communication Fundamentals",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Communication Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 14,
@@ -136,8 +370,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Effective Communication",
+        "link": "https://www.coursera.org/learn/communication-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Active Listening Masterclass",
+        "link": "https://www.udemy.com/course/active-listening-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Business Communication",
+        "link": "https://www.coursera.org/learn/effective-communication",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 15,
@@ -146,8 +398,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Leadership Communication",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Listening Skills",
+        "link": "https://www.linkedin.com/learning/topics/active-listening",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Influencing and Persuasion",
+        "link": "https://www.edx.org/learn/communication",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 16,
@@ -156,8 +426,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/systems-thinking"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Systems Analysis Basics",
+        "link": "https://www.youtube.com/watch?v=FzKnlJ0OIOU",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Systems Thinking Intro",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Systems Fundamentals",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 17,
@@ -166,8 +454,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/systems-thinking"
+    "resources": [
+      {
+        "platform": "Udemy",
+        "title": "Systems Analysis and Design",
+        "link": "https://www.udemy.com/course/systems-analysis-and-design",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Systems Thinking",
+        "link": "https://www.coursera.org/learn/systems-thinking",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Business Analysis",
+        "link": "https://www.coursera.org/learn/business-analysis",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 18,
@@ -176,8 +482,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/systems-thinking"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Systems Engineering",
+        "link": "https://www.edx.org/learn/systems-engineering",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Advanced Systems Analysis",
+        "link": "https://www.linkedin.com/learning/topics/systems-analysis",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Systems Architecture",
+        "link": "https://www.edx.org/learn/systems-engineering",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 19,
@@ -186,8 +510,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Decision Making Basics",
+        "link": "https://www.youtube.com/watch?v=d7Jnmi2BkS8",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Logical Decision Making",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Problem Solving Fundamentals",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 20,
@@ -196,8 +538,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Decision Making Skills",
+        "link": "https://www.coursera.org/learn/decision-making",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Judgment and Decision Making",
+        "link": "https://www.udemy.com/course/decision-making-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Critical Thinking Skills",
+        "link": "https://www.coursera.org/learn/critical-thinking-skills",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 21,
@@ -206,8 +566,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Decision Making",
+        "link": "https://www.edx.org/learn/decision-making",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Decision Making",
+        "link": "https://www.linkedin.com/learning/topics/decision-making",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Strategic Leadership",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 22,
@@ -216,8 +594,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/writing-skills"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Writing Skills Basics",
+        "link": "https://www.youtube.com/watch?v=8RRmSMdcpWc",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Grammar and Writing",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Technical Writing Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 23,
@@ -226,8 +622,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/writing-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Business Writing",
+        "link": "https://www.coursera.org/learn/writing-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Professional Writing",
+        "link": "https://www.udemy.com/course/business-writing",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Academic Writing",
+        "link": "https://www.coursera.org/learn/academic-english",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 24,
@@ -236,8 +650,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/writing-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Professional Writing",
+        "link": "https://www.edx.org/learn/writing",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Writing",
+        "link": "https://www.linkedin.com/learning/topics/writing",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Content Strategy",
+        "link": "https://www.edx.org/learn/content-strategy",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 25,
@@ -246,8 +678,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/problem-solving"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Problem Solving Techniques",
+        "link": "https://www.youtube.com/watch?v=Lkv_Ku5dQEA",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Logic and Problem Solving",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Algorithmic Thinking",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 26,
@@ -256,8 +706,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/problem-solving"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Creative Problem Solving",
+        "link": "https://www.coursera.org/learn/creative-problem-solving",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Problem Solving Masterclass",
+        "link": "https://www.udemy.com/course/problem-solving-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Design Thinking",
+        "link": "https://www.coursera.org/learn/design-thinking",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 27,
@@ -266,8 +734,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/problem-solving"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Problem Solving",
+        "link": "https://www.edx.org/learn/problem-solving",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Problem Solving",
+        "link": "https://www.linkedin.com/learning/topics/problem-solving",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Strategic Decision Making",
+        "link": "https://www.edx.org/learn/decision-making",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 28,
@@ -276,8 +762,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/public-speaking"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Public Speaking for Beginners",
+        "link": "https://www.youtube.com/watch?v=AykYRO5d_lI",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Grammar and Speaking",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Communication Skills",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 29,
@@ -286,8 +790,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/public-speaking"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Public Speaking",
+        "link": "https://www.coursera.org/learn/public-speaking",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Public Speaking Complete",
+        "link": "https://www.udemy.com/course/public-speaking-complete",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Dynamic Public Speaking",
+        "link": "https://www.coursera.org/specializations/public-speaking",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 30,
@@ -296,8 +818,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/public-speaking"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Executive Communication",
+        "link": "https://www.edx.org/learn/communication",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Presence",
+        "link": "https://www.linkedin.com/learning/topics/public-speaking",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Leadership and Influence",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 31,
@@ -306,8 +846,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Active+Learning"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Active Learning for Beginners",
+        "link": "https://www.youtube.com/results?search_query=Active+Learning+for+beginners",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Active Learning Basics",
+        "link": "https://www.khanacademy.org",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Active Learning Fundamentals",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 32,
@@ -316,8 +874,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Active+Learning"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Active Learning - Intermediate",
+        "link": "https://www.coursera.org/search?query=Active+Learning",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Active Learning Complete Course",
+        "link": "https://www.udemy.com/courses/search/?q=Active+Learning",
+        "type": "video course"
+      },
+      {
+        "platform": "Kaggle",
+        "title": "Active Learning Practice",
+        "link": "https://www.kaggle.com/search?q=Active+Learning",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 33,
@@ -326,8 +902,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Active+Learning"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Active Learning",
+        "link": "https://www.edx.org/search?q=Active+Learning",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Active Learning Professional",
+        "link": "https://www.linkedin.com/learning/search?keywords=Active+Learning",
+        "type": "professional course"
+      },
+      {
+        "platform": "GitHub",
+        "title": "Active Learning Projects",
+        "link": "https://github.com/topics/active-learning",
+        "type": "hands-on projects"
+      }
+    ]
   },
   {
     "id": 34,
@@ -336,8 +930,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Troubleshooting"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Troubleshooting Basics",
+        "link": "https://www.youtube.com/watch?v=3RjQoifQKqg",
+        "type": "free video"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "IT Support Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Problem Diagnosis",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      }
+    ]
   },
   {
     "id": 35,
@@ -346,8 +958,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Troubleshooting"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "IT Support Professional",
+        "link": "https://www.coursera.org/professional-certificates/google-it-support",
+        "type": "certificate"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Advanced Troubleshooting",
+        "link": "https://www.udemy.com/course/troubleshooting-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Technical Support Fundamentals",
+        "link": "https://www.coursera.org/learn/technical-support-fundamentals",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 36,
@@ -356,8 +986,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Troubleshooting"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced IT Management",
+        "link": "https://www.edx.org/learn/information-technology",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Expert Troubleshooting",
+        "link": "https://www.linkedin.com/learning/topics/troubleshooting",
+        "type": "professional course"
+      },
+      {
+        "platform": "GitHub",
+        "title": "Open Source Debugging Projects",
+        "link": "https://github.com/topics/debugging",
+        "type": "hands-on projects"
+      }
+    ]
   },
   {
     "id": 37,
@@ -366,8 +1014,26 @@
     "level": "beginner",
     "domain": "technical",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/project-management-foundations"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Project Monitoring Basics",
+        "link": "https://www.youtube.com/results?search_query=project+monitoring+basics",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Planning and Tracking",
+        "link": "https://www.khanacademy.org",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Data Tracking Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 38,
@@ -376,8 +1042,26 @@
     "level": "intermediate",
     "domain": "technical",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/project-management-foundations"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Project Execution",
+        "link": "https://www.coursera.org/learn/project-execution",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Project Monitoring and Control",
+        "link": "https://www.udemy.com/course/project-monitoring",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Project Management Foundations",
+        "link": "https://www.coursera.org/learn/project-management-foundations",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 39,
@@ -386,8 +1070,26 @@
     "level": "expert",
     "domain": "technical",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/project-management-foundations"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Project Management",
+        "link": "https://www.edx.org/learn/project-management",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Strategic Monitoring",
+        "link": "https://www.linkedin.com/learning/topics/monitoring",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "PMP Certification Prep",
+        "link": "https://www.edx.org/learn/project-management",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 40,
@@ -396,8 +1098,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "HR Management Basics",
+        "link": "https://www.youtube.com/watch?v=5vDfDNFMHtg",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Leadership Fundamentals",
+        "link": "https://www.khanacademy.org",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Team Management Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 41,
@@ -406,8 +1126,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Human Resource Management",
+        "link": "https://www.coursera.org/learn/human-resource-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "HR Management Complete",
+        "link": "https://www.udemy.com/course/hr-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Managing People",
+        "link": "https://www.coursera.org/learn/managing-people",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 42,
@@ -416,8 +1154,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Strategic HR Management",
+        "link": "https://www.edx.org/learn/human-resources",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Advanced People Management",
+        "link": "https://www.linkedin.com/learning/topics/people-management",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "People Analytics",
+        "link": "https://www.edx.org/learn/people-analytics",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 43,
@@ -426,8 +1182,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Khan Academy",
+        "title": "Reading and Comprehension",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "YouTube",
+        "title": "Reading Comprehension Tips",
+        "link": "https://www.youtube.com/watch?v=xHMDOuYSAaE",
+        "type": "free video"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "English Reading Skills",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 44,
@@ -436,8 +1210,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Academic English Reading",
+        "link": "https://www.coursera.org/learn/academic-english",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Speed Reading Mastery",
+        "link": "https://www.udemy.com/course/speed-reading",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Communication Skills",
+        "link": "https://www.coursera.org/learn/communication-skills",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 45,
@@ -446,8 +1238,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Reading and Analysis",
+        "link": "https://www.edx.org/learn/reading",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Business Reading Skills",
+        "link": "https://www.linkedin.com/learning/topics/reading-comprehension",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Critical Reading Skills",
+        "link": "https://www.edx.org/learn/critical-thinking",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 46,
@@ -456,8 +1266,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/critical-thinking-skills"
+    "resources": [
+      {
+        "platform": "Khan Academy",
+        "title": "Logic and Reasoning",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "YouTube",
+        "title": "Critical Thinking Basics",
+        "link": "https://www.youtube.com/watch?v=Cum3k-Wglfw",
+        "type": "free video"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Think Like a Programmer",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 47,
@@ -466,8 +1294,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/critical-thinking-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Critical Thinking Skills",
+        "link": "https://www.coursera.org/learn/critical-thinking-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Master Critical Thinking",
+        "link": "https://www.udemy.com/course/critical-thinking",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Problem Solving Skills",
+        "link": "https://www.coursera.org/learn/problem-solving",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 48,
@@ -476,8 +1322,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/critical-thinking-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Critical Thinking",
+        "link": "https://www.edx.org/learn/critical-thinking",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Strategic Thinking",
+        "link": "https://www.linkedin.com/learning/topics/strategic-thinking",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Decision Making and Scenarios",
+        "link": "https://www.edx.org/learn/decision-making",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 49,
@@ -486,8 +1350,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Decision Making Basics",
+        "link": "https://www.youtube.com/watch?v=d7Jnmi2BkS8",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Logical Decision Making",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Problem Solving Fundamentals",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 50,
@@ -496,8 +1378,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Decision Making Skills",
+        "link": "https://www.coursera.org/learn/decision-making",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Judgment and Decision Making",
+        "link": "https://www.udemy.com/course/decision-making-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Critical Thinking Skills",
+        "link": "https://www.coursera.org/learn/critical-thinking-skills",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 51,
@@ -506,8 +1406,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Decision Making",
+        "link": "https://www.edx.org/learn/decision-making",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Decision Making",
+        "link": "https://www.linkedin.com/learning/topics/decision-making",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Strategic Leadership",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 52,
@@ -516,8 +1434,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Active Listening Skills",
+        "link": "https://www.youtube.com/watch?v=rzsVh8YwZEQ",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Communication Fundamentals",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Communication Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 53,
@@ -526,8 +1462,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Effective Communication",
+        "link": "https://www.coursera.org/learn/communication-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Active Listening Masterclass",
+        "link": "https://www.udemy.com/course/active-listening-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Business Communication",
+        "link": "https://www.coursera.org/learn/effective-communication",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 54,
@@ -536,8 +1490,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Leadership Communication",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Listening Skills",
+        "link": "https://www.linkedin.com/learning/topics/active-listening",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Influencing and Persuasion",
+        "link": "https://www.edx.org/learn/communication",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 55,
@@ -546,8 +1518,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/public-speaking"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Public Speaking for Beginners",
+        "link": "https://www.youtube.com/watch?v=AykYRO5d_lI",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Grammar and Speaking",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Communication Skills",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 56,
@@ -556,8 +1546,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/public-speaking"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Public Speaking",
+        "link": "https://www.coursera.org/learn/public-speaking",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Public Speaking Complete",
+        "link": "https://www.udemy.com/course/public-speaking-complete",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Dynamic Public Speaking",
+        "link": "https://www.coursera.org/specializations/public-speaking",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 57,
@@ -566,8 +1574,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/public-speaking"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Executive Communication",
+        "link": "https://www.edx.org/learn/communication",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Presence",
+        "link": "https://www.linkedin.com/learning/topics/public-speaking",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Leadership and Influence",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 58,
@@ -576,8 +1602,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Active+Learning"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Active Learning for Beginners",
+        "link": "https://www.youtube.com/results?search_query=Active+Learning+for+beginners",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Active Learning Basics",
+        "link": "https://www.khanacademy.org",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Active Learning Fundamentals",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 59,
@@ -586,8 +1630,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Active+Learning"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Active Learning - Intermediate",
+        "link": "https://www.coursera.org/search?query=Active+Learning",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Active Learning Complete Course",
+        "link": "https://www.udemy.com/courses/search/?q=Active+Learning",
+        "type": "video course"
+      },
+      {
+        "platform": "Kaggle",
+        "title": "Active Learning Practice",
+        "link": "https://www.kaggle.com/search?q=Active+Learning",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 60,
@@ -596,8 +1658,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Active+Learning"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Active Learning",
+        "link": "https://www.edx.org/search?q=Active+Learning",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Active Learning Professional",
+        "link": "https://www.linkedin.com/learning/search?keywords=Active+Learning",
+        "type": "professional course"
+      },
+      {
+        "platform": "GitHub",
+        "title": "Active Learning Projects",
+        "link": "https://github.com/topics/active-learning",
+        "type": "hands-on projects"
+      }
+    ]
   },
   {
     "id": 61,
@@ -606,8 +1686,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/project-management-foundations"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Project Monitoring Basics",
+        "link": "https://www.youtube.com/results?search_query=project+monitoring+basics",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Planning and Tracking",
+        "link": "https://www.khanacademy.org",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Data Tracking Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 62,
@@ -616,8 +1714,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/project-management-foundations"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Project Execution",
+        "link": "https://www.coursera.org/learn/project-execution",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Project Monitoring and Control",
+        "link": "https://www.udemy.com/course/project-monitoring",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Project Management Foundations",
+        "link": "https://www.coursera.org/learn/project-management-foundations",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 63,
@@ -626,8 +1742,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/project-management-foundations"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Project Management",
+        "link": "https://www.edx.org/learn/project-management",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Strategic Monitoring",
+        "link": "https://www.linkedin.com/learning/topics/monitoring",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "PMP Certification Prep",
+        "link": "https://www.edx.org/learn/project-management",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 64,
@@ -636,8 +1770,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Persuasion"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Persuasion for Beginners",
+        "link": "https://www.youtube.com/results?search_query=Persuasion+for+beginners",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Persuasion Basics",
+        "link": "https://www.khanacademy.org",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Persuasion Fundamentals",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 65,
@@ -646,8 +1798,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Persuasion"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Persuasion - Intermediate",
+        "link": "https://www.coursera.org/search?query=Persuasion",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Persuasion Complete Course",
+        "link": "https://www.udemy.com/courses/search/?q=Persuasion",
+        "type": "video course"
+      },
+      {
+        "platform": "Kaggle",
+        "title": "Persuasion Practice",
+        "link": "https://www.kaggle.com/search?q=Persuasion",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 66,
@@ -656,8 +1826,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Persuasion"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Persuasion",
+        "link": "https://www.edx.org/search?q=Persuasion",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Persuasion Professional",
+        "link": "https://www.linkedin.com/learning/search?keywords=Persuasion",
+        "type": "professional course"
+      },
+      {
+        "platform": "GitHub",
+        "title": "Persuasion Projects",
+        "link": "https://github.com/topics/persuasion",
+        "type": "hands-on projects"
+      }
+    ]
   },
   {
     "id": 67,
@@ -666,8 +1854,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Emotional Intelligence Basics",
+        "link": "https://www.youtube.com/watch?v=Y7m9eNoB3NU",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Social Skills Fundamentals",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Interpersonal Skills",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 68,
@@ -676,8 +1882,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Emotional Intelligence",
+        "link": "https://www.coursera.org/learn/emotional-intelligence",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Social Intelligence",
+        "link": "https://www.udemy.com/course/emotional-intelligence",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Inspiring Leadership",
+        "link": "https://www.coursera.org/learn/inspiring-leadership",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 69,
@@ -686,8 +1910,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced EQ Leadership",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Emotional Intelligence",
+        "link": "https://www.linkedin.com/learning/topics/emotional-intelligence",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Organizational Psychology",
+        "link": "https://www.edx.org/learn/psychology",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 70,
@@ -696,8 +1938,26 @@
     "level": "beginner",
     "domain": "business",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/problem-solving"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Problem Solving Techniques",
+        "link": "https://www.youtube.com/watch?v=Lkv_Ku5dQEA",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Logic and Problem Solving",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Algorithmic Thinking",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 71,
@@ -706,8 +1966,26 @@
     "level": "intermediate",
     "domain": "business",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/problem-solving"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Creative Problem Solving",
+        "link": "https://www.coursera.org/learn/creative-problem-solving",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Problem Solving Masterclass",
+        "link": "https://www.udemy.com/course/problem-solving-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Design Thinking",
+        "link": "https://www.coursera.org/learn/design-thinking",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 72,
@@ -716,8 +1994,26 @@
     "level": "expert",
     "domain": "business",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/problem-solving"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Problem Solving",
+        "link": "https://www.edx.org/learn/problem-solving",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Problem Solving",
+        "link": "https://www.linkedin.com/learning/topics/problem-solving",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Strategic Decision Making",
+        "link": "https://www.edx.org/learn/decision-making",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 73,
@@ -726,8 +2022,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Active Listening Skills",
+        "link": "https://www.youtube.com/watch?v=rzsVh8YwZEQ",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Communication Fundamentals",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Communication Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 74,
@@ -736,8 +2050,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Effective Communication",
+        "link": "https://www.coursera.org/learn/communication-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Active Listening Masterclass",
+        "link": "https://www.udemy.com/course/active-listening-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Business Communication",
+        "link": "https://www.coursera.org/learn/effective-communication",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 75,
@@ -746,8 +2078,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Leadership Communication",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Listening Skills",
+        "link": "https://www.linkedin.com/learning/topics/active-listening",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Influencing and Persuasion",
+        "link": "https://www.edx.org/learn/communication",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 76,
@@ -756,8 +2106,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/project-management-foundations"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Project Monitoring Basics",
+        "link": "https://www.youtube.com/results?search_query=project+monitoring+basics",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Planning and Tracking",
+        "link": "https://www.khanacademy.org",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Data Tracking Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 77,
@@ -766,8 +2134,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/project-management-foundations"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Project Execution",
+        "link": "https://www.coursera.org/learn/project-execution",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Project Monitoring and Control",
+        "link": "https://www.udemy.com/course/project-monitoring",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Project Management Foundations",
+        "link": "https://www.coursera.org/learn/project-management-foundations",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 78,
@@ -776,8 +2162,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/project-management-foundations"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Project Management",
+        "link": "https://www.edx.org/learn/project-management",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Strategic Monitoring",
+        "link": "https://www.linkedin.com/learning/topics/monitoring",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "PMP Certification Prep",
+        "link": "https://www.edx.org/learn/project-management",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 79,
@@ -786,8 +2190,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Emotional Intelligence Basics",
+        "link": "https://www.youtube.com/watch?v=Y7m9eNoB3NU",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Social Skills Fundamentals",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Interpersonal Skills",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 80,
@@ -796,8 +2218,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Emotional Intelligence",
+        "link": "https://www.coursera.org/learn/emotional-intelligence",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Social Intelligence",
+        "link": "https://www.udemy.com/course/emotional-intelligence",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Inspiring Leadership",
+        "link": "https://www.coursera.org/learn/inspiring-leadership",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 81,
@@ -806,8 +2246,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced EQ Leadership",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Emotional Intelligence",
+        "link": "https://www.linkedin.com/learning/topics/emotional-intelligence",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Organizational Psychology",
+        "link": "https://www.edx.org/learn/psychology",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 82,
@@ -816,8 +2274,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/leadership-management"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Team Coordination Basics",
+        "link": "https://www.youtube.com/results?search_query=team+coordination+basics",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Teamwork Fundamentals",
+        "link": "https://www.khanacademy.org",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Collaboration Skills",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 83,
@@ -826,8 +2302,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/leadership-management"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Leadership and Management",
+        "link": "https://www.coursera.org/learn/leadership-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Team Coordination Skills",
+        "link": "https://www.udemy.com/course/team-coordination",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Project Management Basics",
+        "link": "https://www.coursera.org/learn/project-management-foundations",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 84,
@@ -836,8 +2330,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/leadership-management"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Leadership",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Strategic Coordination",
+        "link": "https://www.linkedin.com/learning/topics/coordination",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Organizational Leadership",
+        "link": "https://www.edx.org/learn/organizational-leadership",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 85,
@@ -846,8 +2358,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/work-smarter-not-harder"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Time Management Tips",
+        "link": "https://www.youtube.com/watch?v=iDbdXTMnOmE",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Study and Time Skills",
+        "link": "https://www.khanacademy.org/college-careers-more",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Productivity Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 86,
@@ -856,8 +2386,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/work-smarter-not-harder"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Work Smarter Not Harder",
+        "link": "https://www.coursera.org/learn/work-smarter-not-harder",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Time Management Mastery",
+        "link": "https://www.udemy.com/course/time-management-mastery",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Productivity and Time",
+        "link": "https://www.coursera.org/learn/productivity",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 87,
@@ -866,8 +2414,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/work-smarter-not-harder"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Productivity",
+        "link": "https://www.edx.org/learn/productivity",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Time Management",
+        "link": "https://www.linkedin.com/learning/topics/time-management",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Strategic Planning",
+        "link": "https://www.edx.org/learn/strategic-management",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 88,
@@ -876,8 +2442,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Khan Academy",
+        "title": "Reading and Comprehension",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "YouTube",
+        "title": "Reading Comprehension Tips",
+        "link": "https://www.youtube.com/watch?v=xHMDOuYSAaE",
+        "type": "free video"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "English Reading Skills",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 89,
@@ -886,8 +2470,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Academic English Reading",
+        "link": "https://www.coursera.org/learn/academic-english",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Speed Reading Mastery",
+        "link": "https://www.udemy.com/course/speed-reading",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Communication Skills",
+        "link": "https://www.coursera.org/learn/communication-skills",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 90,
@@ -896,8 +2498,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/communication-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Reading and Analysis",
+        "link": "https://www.edx.org/learn/reading",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Business Reading Skills",
+        "link": "https://www.linkedin.com/learning/topics/reading-comprehension",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Critical Reading Skills",
+        "link": "https://www.edx.org/learn/critical-thinking",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 91,
@@ -906,8 +2526,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/public-speaking"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Public Speaking for Beginners",
+        "link": "https://www.youtube.com/watch?v=AykYRO5d_lI",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Grammar and Speaking",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Communication Skills",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 92,
@@ -916,8 +2554,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/public-speaking"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Public Speaking",
+        "link": "https://www.coursera.org/learn/public-speaking",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Public Speaking Complete",
+        "link": "https://www.udemy.com/course/public-speaking-complete",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Dynamic Public Speaking",
+        "link": "https://www.coursera.org/specializations/public-speaking",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 93,
@@ -926,8 +2582,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/public-speaking"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Executive Communication",
+        "link": "https://www.edx.org/learn/communication",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Presence",
+        "link": "https://www.linkedin.com/learning/topics/public-speaking",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Leadership and Influence",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 94,
@@ -936,8 +2610,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/critical-thinking-skills"
+    "resources": [
+      {
+        "platform": "Khan Academy",
+        "title": "Logic and Reasoning",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "YouTube",
+        "title": "Critical Thinking Basics",
+        "link": "https://www.youtube.com/watch?v=Cum3k-Wglfw",
+        "type": "free video"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Think Like a Programmer",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 95,
@@ -946,8 +2638,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/critical-thinking-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Critical Thinking Skills",
+        "link": "https://www.coursera.org/learn/critical-thinking-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Master Critical Thinking",
+        "link": "https://www.udemy.com/course/critical-thinking",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Problem Solving Skills",
+        "link": "https://www.coursera.org/learn/problem-solving",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 96,
@@ -956,8 +2666,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/critical-thinking-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Critical Thinking",
+        "link": "https://www.edx.org/learn/critical-thinking",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Strategic Thinking",
+        "link": "https://www.linkedin.com/learning/topics/strategic-thinking",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Decision Making and Scenarios",
+        "link": "https://www.edx.org/learn/decision-making",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 97,
@@ -966,8 +2694,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/operations-management"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Operations Analysis Intro",
+        "link": "https://www.youtube.com/results?search_query=operations+analysis+basics",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Business Operations Basics",
+        "link": "https://www.khanacademy.org/economics-finance-domain",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Data Analysis Basics",
+        "link": "https://www.freecodecamp.org/learn/data-analysis-with-python",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 98,
@@ -976,8 +2722,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/operations-management"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Operations Management",
+        "link": "https://www.coursera.org/learn/operations-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Operations Analysis Complete",
+        "link": "https://www.udemy.com/course/operations-analysis",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Supply Chain Operations",
+        "link": "https://www.coursera.org/learn/supply-chain-operations",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 99,
@@ -986,8 +2750,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/operations-management"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Operations Management",
+        "link": "https://www.edx.org/learn/operations-management",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Operations Leadership",
+        "link": "https://www.linkedin.com/learning/topics/operations",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Operations Strategy",
+        "link": "https://www.edx.org/learn/operations-management",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 100,
@@ -996,8 +2778,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Decision Making Basics",
+        "link": "https://www.youtube.com/watch?v=d7Jnmi2BkS8",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Logical Decision Making",
+        "link": "https://www.khanacademy.org/computing",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Problem Solving Fundamentals",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 101,
@@ -1006,8 +2806,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Decision Making Skills",
+        "link": "https://www.coursera.org/learn/decision-making",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Judgment and Decision Making",
+        "link": "https://www.udemy.com/course/decision-making-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Critical Thinking Skills",
+        "link": "https://www.coursera.org/learn/critical-thinking-skills",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 102,
@@ -1016,8 +2834,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Decision Making",
+        "link": "https://www.edx.org/learn/decision-making",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Decision Making",
+        "link": "https://www.linkedin.com/learning/topics/decision-making",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Strategic Leadership",
+        "link": "https://www.edx.org/learn/leadership",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 103,
@@ -1026,8 +2862,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "HR Management Basics",
+        "link": "https://www.youtube.com/watch?v=5vDfDNFMHtg",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Leadership Fundamentals",
+        "link": "https://www.khanacademy.org",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Team Management Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 104,
@@ -1036,8 +2890,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Human Resource Management",
+        "link": "https://www.coursera.org/learn/human-resource-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "HR Management Complete",
+        "link": "https://www.udemy.com/course/hr-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Managing People",
+        "link": "https://www.coursera.org/learn/managing-people",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 105,
@@ -1046,8 +2918,26 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Strategic HR Management",
+        "link": "https://www.edx.org/learn/human-resources",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Advanced People Management",
+        "link": "https://www.linkedin.com/learning/topics/people-management",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "People Analytics",
+        "link": "https://www.edx.org/learn/people-analytics",
+        "type": "university course"
+      }
+    ]
   },
   {
     "id": 106,
@@ -1056,8 +2946,26 @@
     "level": "beginner",
     "domain": "operational",
     "duration_weeks": 1,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/writing-skills"
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Writing Skills Basics",
+        "link": "https://www.youtube.com/watch?v=8RRmSMdcpWc",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Grammar and Writing",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Technical Writing Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
   },
   {
     "id": 107,
@@ -1066,8 +2974,26 @@
     "level": "intermediate",
     "domain": "operational",
     "duration_weeks": 2,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/writing-skills"
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Business Writing",
+        "link": "https://www.coursera.org/learn/writing-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Professional Writing",
+        "link": "https://www.udemy.com/course/business-writing",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Academic Writing",
+        "link": "https://www.coursera.org/learn/academic-english",
+        "type": "video course"
+      }
+    ]
   },
   {
     "id": 108,
@@ -1076,7 +3002,529 @@
     "level": "expert",
     "domain": "operational",
     "duration_weeks": 3,
-    "platform": "Coursera",
-    "link": "https://www.coursera.org/learn/writing-skills"
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Professional Writing",
+        "link": "https://www.edx.org/learn/writing",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Executive Writing",
+        "link": "https://www.linkedin.com/learning/topics/writing",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Content Strategy",
+        "link": "https://www.edx.org/learn/content-strategy",
+        "type": "university course"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "title": "Mathematics - Fundamentals",
+    "skill": "Mathematics",
+    "level": "beginner",
+    "domain": "operational",
+    "duration_weeks": 1,
+    "resources": [
+      {
+        "platform": "Khan Academy",
+        "title": "Basic Mathematics",
+        "link": "https://www.khanacademy.org/math",
+        "type": "free course"
+      },
+      {
+        "platform": "YouTube",
+        "title": "Math for Beginners",
+        "link": "https://www.youtube.com/watch?v=OmJ-4B-mS-Y",
+        "type": "free video"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Mathematics Fundamentals",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "title": "Mathematics - Intermediate",
+    "skill": "Mathematics",
+    "level": "intermediate",
+    "domain": "operational",
+    "duration_weeks": 2,
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Mathematics for Engineers",
+        "link": "https://www.coursera.org/learn/mathematics-for-engineers",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Applied Mathematics",
+        "link": "https://www.udemy.com/course/applied-mathematics",
+        "type": "video course"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Algebra and Statistics",
+        "link": "https://www.khanacademy.org/math/algebra",
+        "type": "free course"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "title": "Mathematics - Advanced",
+    "skill": "Mathematics",
+    "level": "expert",
+    "domain": "operational",
+    "duration_weeks": 3,
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Mathematics",
+        "link": "https://www.edx.org/learn/mathematics",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Applied Math for Professionals",
+        "link": "https://www.linkedin.com/learning/topics/mathematics",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Mathematical Thinking",
+        "link": "https://www.edx.org/learn/mathematics",
+        "type": "university course"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "title": "Equipment Selection - Fundamentals",
+    "skill": "Equipment Selection",
+    "level": "beginner",
+    "domain": "operational",
+    "duration_weeks": 1,
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Equipment Selection Guide",
+        "link": "https://www.youtube.com/results?search_query=industrial+equipment+selection",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Physics and Engineering Basics",
+        "link": "https://www.khanacademy.org/science/physics",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Technical Analysis Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "title": "Equipment Selection - Intermediate",
+    "skill": "Equipment Selection",
+    "level": "intermediate",
+    "domain": "operational",
+    "duration_weeks": 2,
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Industrial Equipment Management",
+        "link": "https://www.coursera.org/learn/industrial-equipment",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Equipment Management",
+        "link": "https://www.udemy.com/course/equipment-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Operations Management",
+        "link": "https://www.coursera.org/learn/operations-management",
+        "type": "video course"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "title": "Equipment Selection - Advanced",
+    "skill": "Equipment Selection",
+    "level": "expert",
+    "domain": "operational",
+    "duration_weeks": 3,
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Equipment Engineering",
+        "link": "https://www.edx.org/learn/engineering",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Equipment Strategy",
+        "link": "https://www.linkedin.com/learning/topics/equipment-management",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Asset Management",
+        "link": "https://www.edx.org/learn/asset-management",
+        "type": "university course"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "title": "Operation and Control - Fundamentals",
+    "skill": "Operation and Control",
+    "level": "beginner",
+    "domain": "operational",
+    "duration_weeks": 1,
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Operations Control Basics",
+        "link": "https://www.youtube.com/results?search_query=operations+control+basics",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Systems and Control",
+        "link": "https://www.khanacademy.org/science/physics",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Process Control Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "title": "Operation and Control - Intermediate",
+    "skill": "Operation and Control",
+    "level": "intermediate",
+    "domain": "operational",
+    "duration_weeks": 2,
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Operations Management",
+        "link": "https://www.coursera.org/learn/operations-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Production Control",
+        "link": "https://www.udemy.com/course/operations-control",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Supply Chain Operations",
+        "link": "https://www.coursera.org/learn/supply-chain-operations",
+        "type": "video course"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "title": "Operation and Control - Advanced",
+    "skill": "Operation and Control",
+    "level": "expert",
+    "domain": "operational",
+    "duration_weeks": 3,
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Operations",
+        "link": "https://www.edx.org/learn/operations-management",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Operations Leadership",
+        "link": "https://www.linkedin.com/learning/topics/operations",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Industrial Operations",
+        "link": "https://www.edx.org/learn/operations-management",
+        "type": "university course"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "title": "Quality Control Analysis - Fundamentals",
+    "skill": "Quality Control Analysis",
+    "level": "beginner",
+    "domain": "operational",
+    "duration_weeks": 1,
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Quality Control Basics",
+        "link": "https://www.youtube.com/watch?v=JTRMjHb0MXA",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Statistics for Quality",
+        "link": "https://www.khanacademy.org/math/statistics-probability",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Data Analysis Basics",
+        "link": "https://www.freecodecamp.org/learn/data-analysis-with-python",
+        "type": "interactive"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "title": "Quality Control Analysis - Intermediate",
+    "skill": "Quality Control Analysis",
+    "level": "intermediate",
+    "domain": "operational",
+    "duration_weeks": 2,
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Six Sigma Principles",
+        "link": "https://www.coursera.org/learn/six-sigma-principles",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Quality Management Complete",
+        "link": "https://www.udemy.com/course/quality-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Lean Six Sigma Green Belt",
+        "link": "https://www.coursera.org/learn/six-sigma-green-belt",
+        "type": "certificate"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "title": "Quality Control Analysis - Advanced",
+    "skill": "Quality Control Analysis",
+    "level": "expert",
+    "domain": "operational",
+    "duration_weeks": 3,
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Advanced Quality Engineering",
+        "link": "https://www.edx.org/learn/quality-management",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Quality Strategy",
+        "link": "https://www.linkedin.com/learning/topics/quality-management",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Six Sigma Black Belt",
+        "link": "https://www.edx.org/learn/six-sigma",
+        "type": "university course"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "title": "Equipment Maintenance - Fundamentals",
+    "skill": "Equipment Maintenance",
+    "level": "beginner",
+    "domain": "operational",
+    "duration_weeks": 1,
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Equipment Maintenance Basics",
+        "link": "https://www.youtube.com/results?search_query=equipment+maintenance+basics",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Basic Mechanics",
+        "link": "https://www.khanacademy.org/science/physics",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Technical Skills Basics",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "title": "Equipment Maintenance - Intermediate",
+    "skill": "Equipment Maintenance",
+    "level": "intermediate",
+    "domain": "operational",
+    "duration_weeks": 2,
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Maintenance Management",
+        "link": "https://www.coursera.org/learn/maintenance-management",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Equipment Maintenance Complete",
+        "link": "https://www.udemy.com/course/equipment-maintenance",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Industrial Safety",
+        "link": "https://www.coursera.org/learn/industrial-safety",
+        "type": "video course"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "title": "Equipment Maintenance - Advanced",
+    "skill": "Equipment Maintenance",
+    "level": "expert",
+    "domain": "operational",
+    "duration_weeks": 3,
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Reliability Engineering",
+        "link": "https://www.edx.org/learn/engineering",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Maintenance Strategy",
+        "link": "https://www.linkedin.com/learning/topics/maintenance",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Asset Management",
+        "link": "https://www.edx.org/learn/asset-management",
+        "type": "university course"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "title": "Negotiation - Fundamentals",
+    "skill": "Negotiation",
+    "level": "beginner",
+    "domain": "business",
+    "duration_weeks": 1,
+    "resources": [
+      {
+        "platform": "YouTube",
+        "title": "Negotiation Basics",
+        "link": "https://www.youtube.com/watch?v=MKUy12QTJ0A",
+        "type": "free video"
+      },
+      {
+        "platform": "Khan Academy",
+        "title": "Conflict Resolution Basics",
+        "link": "https://www.khanacademy.org/ela",
+        "type": "free course"
+      },
+      {
+        "platform": "freeCodeCamp",
+        "title": "Communication and Persuasion",
+        "link": "https://www.freecodecamp.org",
+        "type": "interactive"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "title": "Negotiation - Intermediate",
+    "skill": "Negotiation",
+    "level": "intermediate",
+    "domain": "business",
+    "duration_weeks": 2,
+    "resources": [
+      {
+        "platform": "Coursera",
+        "title": "Successful Negotiation",
+        "link": "https://www.coursera.org/learn/negotiation",
+        "type": "video course"
+      },
+      {
+        "platform": "Udemy",
+        "title": "Negotiation Masterclass",
+        "link": "https://www.udemy.com/course/negotiation-skills",
+        "type": "video course"
+      },
+      {
+        "platform": "Coursera",
+        "title": "Business Negotiation",
+        "link": "https://www.coursera.org/learn/negotiation-introduction",
+        "type": "video course"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "title": "Negotiation - Advanced",
+    "skill": "Negotiation",
+    "level": "expert",
+    "domain": "business",
+    "duration_weeks": 3,
+    "resources": [
+      {
+        "platform": "edX",
+        "title": "Strategic Negotiation",
+        "link": "https://www.edx.org/learn/negotiation",
+        "type": "university course"
+      },
+      {
+        "platform": "LinkedIn Learning",
+        "title": "Advanced Negotiation",
+        "link": "https://www.linkedin.com/learning/topics/negotiation",
+        "type": "professional course"
+      },
+      {
+        "platform": "edX",
+        "title": "Negotiation Mastery",
+        "link": "https://www.edx.org/learn/negotiation",
+        "type": "university course"
+      }
+    ]
   }
 ]

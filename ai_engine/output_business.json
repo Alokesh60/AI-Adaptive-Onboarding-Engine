@@ -6,8 +6,8 @@
     "expanded_gaps": 9,
     "prerequisites_added": 6,
     "total_steps": 17,
-    "total_weeks": 27,
-    "skill_gap_summary": "The candidate has significant skill gaps in Management of Personnel Resources, Negotiation, and Monitoring, with a total gap size of 7 across these three critical areas."
+    "total_weeks": 28,
+    "skill_gap_summary": "The candidate has significant skill gaps in Management of Personnel Resources, Negotiation, and Monitoring, with a total of 7 skill levels needing development to meet the required standards."
   },
   "skill_gaps": [
     {
@@ -31,6 +31,14 @@
   ],
   "expanded_gaps": [
     {
+      "skill": "Coordination",
+      "current_level": 0,
+      "required_level": 1,
+      "gap_size": 1,
+      "auto_added": true,
+      "reason": "Prerequisite automatically added for learning path"
+    },
+    {
       "skill": "Critical Thinking",
       "current_level": 0,
       "required_level": 1,
@@ -47,26 +55,18 @@
       "reason": "Prerequisite automatically added for learning path"
     },
     {
+      "skill": "Management of Personnel Resources",
+      "current_level": 0,
+      "required_level": 3,
+      "gap_size": 3
+    },
+    {
       "skill": "Speaking",
       "current_level": 0,
       "required_level": 1,
       "gap_size": 1,
       "auto_added": true,
       "reason": "Prerequisite automatically added for learning path"
-    },
-    {
-      "skill": "Coordination",
-      "current_level": 0,
-      "required_level": 1,
-      "gap_size": 1,
-      "auto_added": true,
-      "reason": "Prerequisite automatically added for learning path"
-    },
-    {
-      "skill": "Management of Personnel Resources",
-      "current_level": 0,
-      "required_level": 3,
-      "gap_size": 3
     },
     {
       "skill": "Reading Comprehension",
@@ -100,53 +100,53 @@
   "learning_path": [
     {
       "step_number": 1,
-      "course_id": 4,
-      "course_title": "Critical Thinking - Fundamentals",
-      "skill": "Critical Thinking",
-      "level": "beginner",
-      "duration_weeks": 1,
-      "link": "https://www.coursera.org/learn/critical-thinking-skills",
-      "reason": "Critical Thinking is a prerequisite and the candidate has no knowledge, starting with fundamentals"
-    },
-    {
-      "step_number": 2,
-      "course_id": 19,
-      "course_title": "Judgment and Decision Making - Fundamentals",
-      "skill": "Judgment and Decision Making",
-      "level": "beginner",
-      "duration_weeks": 1,
-      "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making",
-      "reason": "Judgment and Decision Making is a prerequisite and the candidate has no knowledge, starting with fundamentals"
-    },
-    {
-      "step_number": 3,
-      "course_id": 28,
-      "course_title": "Speaking - Fundamentals",
-      "skill": "Speaking",
-      "level": "beginner",
-      "duration_weeks": 1,
-      "link": "https://www.coursera.org/learn/public-speaking",
-      "reason": "Speaking is a prerequisite and the candidate has no knowledge, starting with fundamentals"
-    },
-    {
-      "step_number": 4,
       "course_id": 82,
       "course_title": "Coordination - Fundamentals",
       "skill": "Coordination",
       "level": "beginner",
       "duration_weeks": 1,
       "link": "https://www.coursera.org/learn/leadership-management",
-      "reason": "Coordination is a prerequisite and the candidate has no knowledge, starting with fundamentals"
+      "reason": "Start with the most fundamental prerequisite skill"
     },
     {
-      "step_number": 5,
+      "step_number": 2,
+      "course_id": 4,
+      "course_title": "Critical Thinking - Fundamentals",
+      "skill": "Critical Thinking",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.coursera.org/learn/critical-thinking-skills",
+      "reason": "Address another fundamental prerequisite skill"
+    },
+    {
+      "step_number": 3,
+      "course_id": 19,
+      "course_title": "Judgment and Decision Making - Fundamentals",
+      "skill": "Judgment and Decision Making",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making",
+      "reason": "Complete the fundamental prerequisite skills"
+    },
+    {
+      "step_number": 4,
       "course_id": 1,
       "course_title": "Reading Comprehension - Fundamentals",
       "skill": "Reading Comprehension",
       "level": "beginner",
       "duration_weeks": 1,
       "link": "https://www.coursera.org/learn/communication-skills",
-      "reason": "Reading Comprehension is a prerequisite and the candidate has no knowledge, starting with fundamentals"
+      "reason": "Build foundational skills for further learning"
+    },
+    {
+      "step_number": 5,
+      "course_id": 28,
+      "course_title": "Speaking - Fundamentals",
+      "skill": "Speaking",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.coursera.org/learn/public-speaking",
+      "reason": "Develop essential communication skills"
     },
     {
       "step_number": 6,
@@ -156,47 +156,47 @@
       "level": "beginner",
       "duration_weeks": 1,
       "link": "https://www.coursera.org/learn/communication-skills",
-      "reason": "Active Listening is a prerequisite and the candidate has no knowledge, starting with fundamentals"
+      "reason": "Enhance interpersonal skills"
     },
     {
       "step_number": 7,
-      "course_id": 40,
-      "course_title": "Management of Personnel Resources - Fundamentals",
-      "skill": "Management of Personnel Resources",
-      "level": "beginner",
-      "duration_weeks": 1,
-      "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources",
-      "reason": "Management of Personnel Resources has a large gap, starting with fundamentals"
-    },
-    {
-      "step_number": 8,
-      "course_id": 41,
-      "course_title": "Management of Personnel Resources - Intermediate",
-      "skill": "Management of Personnel Resources",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources",
-      "reason": "Building on the fundamentals of Management of Personnel Resources with intermediate level"
-    },
-    {
-      "step_number": 9,
-      "course_id": 42,
-      "course_title": "Management of Personnel Resources - Advanced",
-      "skill": "Management of Personnel Resources",
-      "level": "expert",
-      "duration_weeks": 3,
-      "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources",
-      "reason": "Finalizing the skill gap in Management of Personnel Resources with advanced level"
-    },
-    {
-      "step_number": 10,
       "course_id": 37,
       "course_title": "Monitoring - Fundamentals",
       "skill": "Monitoring",
       "level": "beginner",
       "duration_weeks": 1,
       "link": "https://www.coursera.org/learn/project-management-foundations",
-      "reason": "Monitoring has a gap, starting with fundamentals"
+      "reason": "Introduce monitoring skills"
+    },
+    {
+      "step_number": 8,
+      "course_id": 40,
+      "course_title": "Management of Personnel Resources - Fundamentals",
+      "skill": "Management of Personnel Resources",
+      "level": "beginner",
+      "duration_weeks": 1,
+      "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources",
+      "reason": "Begin building HR-specific skills"
+    },
+    {
+      "step_number": 9,
+      "course_id": 41,
+      "course_title": "Management of Personnel Resources - Intermediate",
+      "skill": "Management of Personnel Resources",
+      "level": "intermediate",
+      "duration_weeks": 2,
+      "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources",
+      "reason": "Continue developing HR skills"
+    },
+    {
+      "step_number": 10,
+      "course_id": 42,
+      "course_title": "Management of Personnel Resources - Advanced",
+      "skill": "Management of Personnel Resources",
+      "level": "expert",
+      "duration_weeks": 3,
+      "link": "https://www.coursera.org/search?query=Management+of+Personnel+Resources",
+      "reason": "Achieve advanced HR skills"
     },
     {
       "step_number": 11,
@@ -206,68 +206,68 @@
       "level": "intermediate",
       "duration_weeks": 2,
       "link": "https://www.coursera.org/learn/project-management-foundations",
-      "reason": "Building on the fundamentals of Monitoring with intermediate level to fulfill the required level"
+      "reason": "Enhance monitoring capabilities"
     },
     {
       "step_number": 12,
-      "course_id": 5,
-      "course_title": "Critical Thinking - Intermediate",
-      "skill": "Critical Thinking",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/learn/critical-thinking-skills",
-      "reason": "Further development of Critical Thinking to support other skills"
+      "course_id": 39,
+      "course_title": "Monitoring - Advanced",
+      "skill": "Monitoring",
+      "level": "expert",
+      "duration_weeks": 3,
+      "link": "https://www.coursera.org/learn/project-management-foundations",
+      "reason": "Reach advanced monitoring level"
     },
     {
       "step_number": 13,
-      "course_id": 20,
-      "course_title": "Judgment and Decision Making - Intermediate",
-      "skill": "Judgment and Decision Making",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making",
-      "reason": "Further development of Judgment and Decision Making to support other skills"
-    },
-    {
-      "step_number": 14,
       "course_id": 29,
       "course_title": "Speaking - Intermediate",
       "skill": "Speaking",
       "level": "intermediate",
       "duration_weeks": 2,
       "link": "https://www.coursera.org/learn/public-speaking",
-      "reason": "Further development of Speaking to support other skills"
+      "reason": "Improve speaking skills further"
     },
     {
-      "step_number": 15,
-      "course_id": 83,
-      "course_title": "Coordination - Intermediate",
-      "skill": "Coordination",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/learn/leadership-management",
-      "reason": "Further development of Coordination to support other skills"
-    },
-    {
-      "step_number": 16,
-      "course_id": 2,
-      "course_title": "Reading Comprehension - Intermediate",
-      "skill": "Reading Comprehension",
-      "level": "intermediate",
-      "duration_weeks": 2,
-      "link": "https://www.coursera.org/learn/communication-skills",
-      "reason": "Further development of Reading Comprehension to support other skills"
-    },
-    {
-      "step_number": 17,
+      "step_number": 14,
       "course_id": 14,
       "course_title": "Active Listening - Intermediate",
       "skill": "Active Listening",
       "level": "intermediate",
       "duration_weeks": 2,
       "link": "https://www.coursera.org/learn/communication-skills",
-      "reason": "Further development of Active Listening to support other skills"
+      "reason": "Refine active listening skills"
+    },
+    {
+      "step_number": 15,
+      "course_id": 5,
+      "course_title": "Critical Thinking - Intermediate",
+      "skill": "Critical Thinking",
+      "level": "intermediate",
+      "duration_weeks": 2,
+      "link": "https://www.coursera.org/learn/critical-thinking-skills",
+      "reason": "Advance critical thinking"
+    },
+    {
+      "step_number": 16,
+      "course_id": 20,
+      "course_title": "Judgment and Decision Making - Intermediate",
+      "skill": "Judgment and Decision Making",
+      "level": "intermediate",
+      "duration_weeks": 2,
+      "link": "https://www.coursera.org/search?query=Judgment+and+Decision+Making",
+      "reason": "Improve judgment and decision-making skills"
+    },
+    {
+      "step_number": 17,
+      "course_id": 2,
+      "course_title": "Reading Comprehension - Intermediate",
+      "skill": "Reading Comprehension",
+      "level": "intermediate",
+      "duration_weeks": 2,
+      "link": "https://www.coursera.org/learn/communication-skills",
+      "reason": "Enhance reading comprehension"
     }
   ],
-  "reasoning_trace": "The candidate is currently missing essential skills such as Management of Personnel Resources, Negotiation, and Monitoring, with significant gaps in Critical Thinking, Judgment and Decision Making, Speaking, Coordination, Reading Comprehension, and Active Listening, which were automatically added as prerequisites to ensure a comprehensive learning foundation. These prerequisite skills were added to provide a solid base for the candidate to develop more complex skills, such as Management of Personnel Resources, which requires effective Critical Thinking and Judgment and Decision Making. The learning path is ordered to first establish fundamental skills, followed by intermediate and advanced levels, allowing the candidate to progressively build expertise, with a focus on sequential development of related skills like Speaking, Coordination, and Active Listening. This personalized learning path is more efficient than a generic onboarding program as it addresses the candidate's specific skill gaps and provides a tailored development plan, resulting in a more effective use of time and resources. Upon completion of the 27-week learning path, the candidate will be capable of effectively managing personnel resources, negotiating, and monitoring, as well as demonstrating advanced critical thinking, decision-making, and communication skills, ultimately becoming a competent HR Manager."
+  "reasoning_trace": "The candidate is currently missing essential skills such as Management of Personnel Resources, Negotiation, and Monitoring, which are crucial for the HR Manager role, with significant gaps in skills like Coordination, Critical Thinking, and Judgment and Decision Making. Certain prerequisite skills like Reading Comprehension, Speaking, and Active Listening were automatically added to the learning path as they are fundamental to the role and necessary for effective learning and development. The learning path is ordered to first establish a foundation in basic skills, followed by intermediate and advanced training in key areas, allowing the candidate to build upon their knowledge and skills in a logical and progressive manner. This personalized learning path is more efficient than a generic onboarding program as it addresses the candidate's specific skill gaps and provides targeted training, resulting in a more effective use of time and resources. Upon completion of the 28-week learning path, the candidate will be capable of effectively managing personnel resources, negotiating, and monitoring, as well as demonstrating strong critical thinking, judgment, and decision-making skills, ultimately becoming a competent HR Manager. The candidate's enhanced skills will enable them to make informed decisions, communicate effectively, and perform their job responsibilities with confidence and proficiency."
 }

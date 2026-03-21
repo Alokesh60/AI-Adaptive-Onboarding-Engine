@@ -102,22 +102,24 @@ def retrieve_all_courses(skill_gaps, catalog):
 
 # ---- Format for LLM Prompt ----
 def format_courses_for_prompt(matched_courses):
-    """
-    Format the matched courses into clean text
-    that can be inserted into an LLM prompt.
-    """
     if not matched_courses:
         return "No courses available."
 
     lines = []
     for course in matched_courses:
+        # Get first resource link for LLM prompt
+        resources = course.get("resources", [])
+        first_link = resources[0]["link"] if resources else "No link available"
+        first_platform = resources[0]["platform"] if resources else "Online"
+
         lines.append(
             f"- ID:{course['id']} | "
             f"{course['title']} | "
             f"Level: {course['level']} | "
             f"Duration: {course['duration_weeks']} weeks | "
             f"Domain: {course['domain']} | "
-            f"Link: {course['link']}"
+            f"Platform: {first_platform} | "
+            f"Link: {first_link}"
         )
 
     return "\n".join(lines)
