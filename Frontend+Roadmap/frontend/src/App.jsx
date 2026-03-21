@@ -16,28 +16,28 @@ export default function App() {
   const [loaderStatus,  setLoaderStatus]  = useState('');
   const [loaderSub,     setLoaderSub]     = useState('');
   const [streamLog,     setStreamLog]     = useState([]);
-  const [backendOnline, setBackendOnline] = useState(null); // null=checking, true, false
+  const [backendOnline, setBackendOnline] = useState(null);
 
   const resultsUnlocked = !!results;
 
-  // ── Ping backend on mount ──────────────────────────────────
   useEffect(() => {
     checkHealth().then(ok => setBackendOnline(ok));
   }, []);
 
-  // ── Scroll to top on view change ───────────────────────────
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, [activeTab, isLoading]);
 
-  // ── Analyze handler — receives PDF File objects ────────────
-  const handleAnalyze = async ({ resumeFile, jdFile }) => {
+  // ── Analyze — receives PDF files AND/OR plain text ─────────
+  const handleAnalyze = async ({ resumeFile, jdFile, resumeText, jdText }) => {
     setIsLoading(true);
     setStreamLog([]);
     try {
       const data = await analyzeProfile(
-        resumeFile,
-        jdFile,
+        resumeFile  || null,
+        jdFile      || null,
+        resumeText  || '',
+        jdText      || '',
         (s, b) => { setLoaderStatus(s); setLoaderSub(b); },
         (line)  => setStreamLog(prev => [...prev, line])
       );
@@ -50,9 +50,9 @@ export default function App() {
     }
   };
 
-  const handleSample     = () => { setResults(SAMPLE_RESULT); setActiveTab('results'); };
-  const handleReset      = () => { setResults(null); setActiveTab('upload'); };
-  const handleTabSwitch  = (tab) => {
+  const handleSample    = () => { setResults(SAMPLE_RESULT); setActiveTab('results'); };
+  const handleReset     = () => { setResults(null); setActiveTab('upload'); };
+  const handleTabSwitch = (tab) => {
     if (tab === 'results' && !resultsUnlocked) return;
     setActiveTab(tab);
   };
@@ -61,19 +61,18 @@ export default function App() {
     <div className="app-shell">
       <Header />
 
-      {/* Backend status banner */}
       {backendOnline === false && (
         <div style={{
-          background: 'rgba(255,107,107,0.08)',
-          border: '1px solid rgba(255,107,107,0.25)',
+          background:   'rgba(255,107,107,0.08)',
+          border:       '1px solid rgba(255,107,107,0.25)',
           borderRadius: 10,
-          padding: '10px 16px',
-          fontSize: 12,
-          color: '#ffaaaa',
+          padding:      '10px 16px',
+          fontSize:     12,
+          color:        '#ffaaaa',
           marginBottom: 12,
-          display: 'flex',
-          alignItems: 'center',
-          gap: 10,
+          display:      'flex',
+          alignItems:   'center',
+          gap:          10,
         }}>
           <span>⚠</span>
           <span>
