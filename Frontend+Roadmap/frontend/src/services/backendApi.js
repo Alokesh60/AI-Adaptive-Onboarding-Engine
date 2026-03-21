@@ -1,24 +1,7 @@
-/**
- * backendApi.js
- * ─────────────────────────────────────────────────────────────
- * Connects the React frontend to the Django REST backend.
- *
- * Endpoint : POST /api/analyze/
- * Content  : multipart/form-data  (two PDF files)
- * Returns  : JSON  → transformed into the shape SkillGapPanel expects
- * ─────────────────────────────────────────────────────────────
- */
-
 const API_BASE = process.env.REACT_APP_API_URL || 'http://localhost:8000';
-
-// ─── Helpers ──────────────────────────────────────────────────
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
-/**
- * Health-check — called once on app load to confirm the Django
- * server is reachable before the user tries to upload files.
- */
 export async function checkHealth() {
   try {
     const res = await fetch(`${API_BASE}/api/health/`);
@@ -28,63 +11,40 @@ export async function checkHealth() {
   }
 }
 
-// ─── Response Transformer ─────────────────────────────────────
-/**
- * The Django backend returns:
- * {
- *   candidate_skills : ["Python", "SQL", …],          // strings
- *   required_skills  : ["Programming", …],             // strings
- *   skill_gaps       : ["Programming", …],             // strings
- *   learning_path    : [ { step_number, course_title, skill,
- *                          level, duration_weeks, link, reason } ],
- *   reasoning_trace  : "…",                           // plain string
- *   summary          : { original_gaps, expanded_gaps,
- *                        prerequisites_added, total_steps,
- *                        total_weeks, skill_gap_summary }
- * }
- *
- * The frontend SkillGapPanel expects:
- * {
- *   candidate_name, years_experience, experience_level, summary,
- *   skills_have      : [{ name, level }],
- *   match_percent    : number,
- *   job_title        : string,
- *   summary_stats    : { original_gaps, prerequisites_added,
- *                        total_steps, total_weeks, skill_gap_summary },
- *   skill_gaps       : [{ skill, current_level, required_level, gap_size }],
- *   expanded_gaps    : [{ skill, current_level, required_level,
- *                         gap_size, auto_added }],
- *   learning_path    : [{ step_number, course_title, skill, level,
- *                         duration_weeks, link, reason, tags }],
- *   reasoning_points : [{ icon, iconClass, title, body, badge, badgeClass }],
- *   reasoning_trace  : string
- * }
- */
-function transformResponse(raw, resumeData) {
+function transformResponse(raw) {
   const {
+    candidate_name   = 'Candidate',
+    experience_years = 0,
+    experience_level = 'mid',
+    job_title        = 'Target Role',
     candidate_skills = [],
     required_skills  = [],
-    skill_gaps       = [],        // simple strings from backend
+    skill_gaps       = [],
     learning_path    = [],
     reasoning_trace  = '',
     summary          = {},
   } = raw;
 
-  // ── skills_have ──────────────────────────────────────────────
-  const skills_have = candidate_skills.map(name => ({
+  // ── Sanitize — ensure all skills arrays contain only strings ─
+  const cleanCandidateSkills = candidate_skills.filter(s => typeof s === 'string');
+  const cleanRequiredSkills  = required_skills.filter(s => typeof s === 'string');
+  const cleanSkillGaps       = skill_gaps.filter(s => typeof s === 'string');
+
+  // ── skills_have ───────────────────────────────────────────
+  const skills_have = cleanCandidateSkills.map(name => ({
     name,
-    level: 'intermediate',        // backend doesn't return levels yet
+    level: 'intermediate',
   }));
 
-  // ── match_percent ─────────────────────────────────────────────
-  const total      = required_skills.length || 1;
-  const matched    = required_skills.filter(
-    s => candidate_skills.map(c => c.toLowerCase()).includes(s.toLowerCase())
+  // ── match_percent ─────────────────────────────────────────
+  const total         = cleanRequiredSkills.length || 1;
+  const matchedCount  = cleanRequiredSkills.filter(s =>
+    cleanCandidateSkills.map(c => c.toLowerCase()).includes(s.toLowerCase())
   ).length;
-  const match_percent = Math.round((matched / total) * 100);
+  const match_percent = Math.round((matchedCount / total) * 100);
 
-  // ── skill_gaps — convert strings → structured objects ─────────
-  const structuredGaps = skill_gaps.map(skill => ({
+  // ── skill_gaps — strings → structured objects ─────────────
+  const structuredGaps = cleanSkillGaps.map(skill => ({
     skill,
     current_level:  0,
     required_level: 3,
@@ -92,9 +52,9 @@ function transformResponse(raw, resumeData) {
     auto_added:     false,
   }));
 
-  // ── expanded_gaps — learning_path may reference extra skills ──
-  const pathSkills   = [...new Set(learning_path.map(s => s.skill))];
-  const gapSkillSet  = new Set(skill_gaps.map(s => s.toLowerCase()));
+  // ── expanded_gaps ─────────────────────────────────────────
+  const pathSkills   = [...new Set(learning_path.map(s => s.skill).filter(s => typeof s === 'string'))];
+  const gapSkillSet  = new Set(cleanSkillGaps.map(s => s.toLowerCase()));
   const expandedGaps = pathSkills.map(skill => ({
     skill,
     current_level:  0,
@@ -103,38 +63,37 @@ function transformResponse(raw, resumeData) {
     auto_added:     !gapSkillSet.has(skill.toLowerCase()),
   }));
 
-  // ── learning_path — add tags if missing ───────────────────────
+  // ── learning_path — enrich with tags ─────────────────────
   const enrichedPath = learning_path.map((step, i) => ({
     ...step,
     step_number: step.step_number ?? i + 1,
-    tags: step.tags ?? _inferTags(step),
+    tags:        step.tags ?? _inferTags(step),
   }));
 
-  // ── summary_stats ─────────────────────────────────────────────
+  // ── summary_stats ─────────────────────────────────────────
   const summary_stats = {
-    original_gaps:       summary.original_gaps       ?? skill_gaps.length,
+    original_gaps:       summary.original_gaps       ?? cleanSkillGaps.length,
     prerequisites_added: summary.prerequisites_added ?? 0,
     total_steps:         summary.total_steps         ?? learning_path.length,
     total_weeks:         summary.total_weeks         ?? enrichedPath.reduce((a, s) => a + (s.duration_weeks || 0), 0),
-    skill_gap_summary:   summary.skill_gap_summary   ?? `${skill_gaps.length} skill gap(s) identified for ${raw.job_title || 'this role'}.`,
+    skill_gap_summary:   summary.skill_gap_summary   ?? `${cleanSkillGaps.length} skill gap(s) identified for ${job_title}.`,
   };
 
-  // ── reasoning_points — derive from reasoning_trace string ─────
+  // ── reasoning_points ─────────────────────────────────────
   const reasoning_points = _deriveReasoningPoints(
-    skill_gaps,
+    cleanSkillGaps,
     summary_stats.prerequisites_added,
-    reasoning_trace
   );
 
   return {
-    candidate_name:   resumeData?.name    || 'Candidate',
-    years_experience: resumeData?.experience_years || 0,
-    experience_level: _mapLevel(resumeData?.experience_level),
+    candidate_name,
+    years_experience: experience_years,
+    experience_level: _mapLevel(experience_level),
     current_title:    null,
-    summary:          `Candidate with ${resumeData?.experience_years || 0} year(s) experience transitioning into ${raw.job_title || 'this role'}.`,
+    summary:          `Candidate with ${experience_years} year(s) experience transitioning into ${job_title}.`,
     skills_have,
     match_percent,
-    job_title:        raw.job_title || summary.job_title || 'Target Role',
+    job_title,
     summary_stats,
     skill_gaps:       structuredGaps,
     expanded_gaps:    expandedGaps,
@@ -144,29 +103,25 @@ function transformResponse(raw, resumeData) {
   };
 }
 
-// ─── Small utility functions ──────────────────────────────────
-
 function _mapLevel(level) {
   const map = { fresher: 'Beginner', mid: 'Intermediate', senior: 'Advanced' };
   return map[level] || 'Intermediate';
 }
 
 function _inferTags(step) {
-  const lvl   = step.level?.toLowerCase() || '';
-  const skill = step.skill?.toLowerCase() || '';
-  const tag1  = skill.includes('prerequisite') || step.reason?.toLowerCase().includes('prerequisite')
-    ? 'Prerequisite' : 'Core skill';
-  const tag2  = lvl === 'beginner'     ? 'Beginner'
-              : lvl === 'intermediate' ? 'Intermediate'
-              : lvl === 'expert'       ? 'Expert'
-              : 'Intermediate';
+  const lvl    = step.level?.toLowerCase() || '';
+  const reason = step.reason?.toLowerCase() || '';
+  const tag1   = reason.includes('prerequisite') ? 'Prerequisite' : 'Core skill';
+  const tag2   = lvl === 'beginner'     ? 'Beginner'
+               : lvl === 'intermediate' ? 'Intermediate'
+               : lvl === 'expert'       ? 'Expert'
+               : 'Intermediate';
   return [tag1, tag2];
 }
 
-function _deriveReasoningPoints(skill_gaps, prereqCount, traceText) {
+function _deriveReasoningPoints(skill_gaps, prereqCount) {
   const points = [];
 
-  // High-priority gaps (first two)
   skill_gaps.slice(0, 2).forEach(skill => {
     points.push({
       icon:       '🔴',
@@ -178,7 +133,6 @@ function _deriveReasoningPoints(skill_gaps, prereqCount, traceText) {
     });
   });
 
-  // Auto-added prerequisites
   if (prereqCount > 0) {
     points.push({
       icon:       '🟡',
@@ -190,7 +144,6 @@ function _deriveReasoningPoints(skill_gaps, prereqCount, traceText) {
     });
   }
 
-  // Medium-priority gaps (remaining)
   skill_gaps.slice(2).forEach(skill => {
     points.push({
       icon:       '🟣',
@@ -205,48 +158,37 @@ function _deriveReasoningPoints(skill_gaps, prereqCount, traceText) {
   return points;
 }
 
-// ─── Main export ──────────────────────────────────────────────
-/**
- * analyzeProfile
- * ─────────────────────────────────────────────────────────────
- * Called by App.jsx exactly like the old claudeApi.js was.
- *
- * Args:
- *   resumeFile  : File object (PDF)
- *   jdFile      : File object (PDF)
- *   onStatus    : (statusText, subText) => void
- *   onStreamLine: (logLine) => void
- *
- * Returns:
- *   Transformed response object ready for SkillGapPanel
- */
-export async function analyzeProfile(resumeFile, jdFile, onStatus, onStreamLine) {
-
-  onStatus('Uploading your documents…', 'Sending resume and job description to server');
+// ── Main export ───────────────────────────────────────────────
+export async function analyzeProfile(
+  resumeFile, jdFile,
+  resumeText, jdText,
+  onStatus, onStreamLine
+) {
+  onStatus('Uploading your documents…', 'Sending to server');
   onStreamLine('Connecting to backend…');
   await sleep(300);
 
-  // ── Build multipart/form-data ──────────────────────────────
   const formData = new FormData();
-  formData.append('resume',          resumeFile);
-  formData.append('job_description', jdFile);
 
-  onStreamLine('Uploading PDF files…');
+  if (resumeFile) formData.append('resume',          resumeFile);
+  if (jdFile)     formData.append('job_description', jdFile);
+
+  if (resumeText && resumeText.trim()) formData.append('resume_text', resumeText.trim());
+  if (jdText     && jdText.trim())     formData.append('jd_text',     jdText.trim());
+
+  onStreamLine('Sending data to Django…');
   onStatus('Parsing your resume…', 'Extracting skills and experience level');
 
-  // ── POST to Django ─────────────────────────────────────────
   let response;
   try {
     response = await fetch(`${API_BASE}/api/analyze/`, {
       method: 'POST',
       body:   formData,
-      // Do NOT set Content-Type — browser sets it automatically
-      // with the correct boundary for multipart/form-data
     });
   } catch (networkErr) {
     throw new Error(
       `Cannot reach the backend at ${API_BASE}. ` +
-      `Make sure Django is running (python manage.py runserver).`
+      `Make sure Django is running: python manage.py runserver`
     );
   }
 
@@ -268,16 +210,7 @@ export async function analyzeProfile(resumeFile, jdFile, onStatus, onStreamLine)
   onStatus('Building your learning path…', 'Generating personalised roadmap');
   await sleep(300);
 
-  // ── Store parsed resume data for transformer ───────────────
-  // The backend returns candidate_skills but not a structured
-  // resume object — we reconstruct a minimal one for the UI
-  const resumeData = {
-    name:             raw.candidate_name || 'Candidate',
-    experience_years: raw.experience_years || 0,
-    experience_level: raw.experience_level || 'mid',
-  };
-
-  const transformed = transformResponse(raw, resumeData);
+  const transformed = transformResponse(raw);
 
   onStreamLine('Analysis complete ✓');
   return transformed;
